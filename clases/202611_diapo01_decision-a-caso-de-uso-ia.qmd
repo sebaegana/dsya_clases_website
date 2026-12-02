@@ -1,0 +1,535 @@
+---
+listing_title: "Diapositiva 01 (2026-11)"
+pdf: "202611_diapo01_decision-a-caso-de-uso-ia.pdf"
+title: "Data Science & Analytics - Experiencias con IA"
+subtitle: "Clase 01 – De la decisión al caso de uso de IA"
+lang: es
+date: today
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    self-contained: true
+    incremental: false
+    transition: fade
+    logo: "imagenes/logo_db.png"
+    footer: "© Sebastián Egaña Santibáñez"
+    include-in-header: styles.html
+  pdf:
+    toc: false
+    papersize: a4
+    geometry: margin=1in
+---
+
+```{r load_packages, message=FALSE, warning=FALSE, include=FALSE}
+library(fontawesome)
+library(tidyverse)
+library(knitr)
+```
+
+# Enlaces
+
+-   `r fa("message", fill = "steelblue")` segana\@fen.uchile.cl
+-   `r fa("computer", fill = "steelblue")` <https://segana.netlify.app>
+-   `r fa("linkedin", fill = "steelblue")` <https://www.linkedin.com/in/sebastian-egana-santibanez/>
+-   `r fa("github", fill = "steelblue")` <https://github.com/sebaegana>
+
+---
+
+## Objetivos de la sesión
+
+Al terminar, podrán:
+
+1. Distinguir qué tipo de **IA** sirve para qué problema.
+2. Formular un caso de uso a partir de la **decisión** que busca mejorar.
+3. Analizar experiencias reales de IA con el **Decision Stack**.
+4. Detectar sesgo de **representación**, sesgo **histórico** y ***data leakage***.
+
+---
+
+## Estructura de la Sesión
+
+::: tiny
+| Bloque | Duración | Contenido |
+|---|---|---|
+| **1** | 15 min | Qué puede hacer la IA hoy en banca |
+| **2** | 30 min | Decisión y Decision Stack |
+| **3** | 20 min | Experiencias con IA: tres casos |
+| **4** | 30 min | Enemigos silenciosos de los datos |
+| **Cierre** | 25 min | Actividad 01 (20) e ideas clave (5) |
+
+: {tbl-colwidths="[20,20,60]"}
+:::
+
+# Bloque 1: La IA hoy en banca
+
+---
+
+## Tres formas de usar IA
+
+::: smaller
+| Tipo | Qué hace | Ejemplo en banca |
+|---|---|---|
+| **Predictiva** | Estima la probabilidad de un resultado | Mora, fraude, fuga de clientes |
+| **Generativa** | Produce y resume texto u otro contenido | Responder consultas sobre documentos internos |
+| **Agentes** | Encadenan pasos y usan herramientas | Reunir antecedentes y preparar un informe |
+
+: {tbl-colwidths="[20,40,40]"}
+:::
+
+---
+
+## Qué cambia con la IA generativa
+
+::: smaller
+- Trabaja con **datos no estructurados**: texto, audio, imágenes, PDFs.
+- Un **LLM** (modelo de lenguaje) puede apoyarse en **RAG**: primero busca en documentos propios y luego redacta.
+- Se usa en lenguaje natural, por lo que **llega a áreas no técnicas**.
+- Sus respuestas son **plausibles, no necesariamente correctas**.
+
+**Objetivo central:** mejorar decisiones y procesos, no "tener IA".
+:::
+
+---
+
+## ¿Por qué cuesta capturar valor?
+
+Solo **23,9%** de las grandes empresas encuestadas se declaraba *data-driven* (NewVantage Partners, 2023).
+
+::: smaller
+- Datos dispersos, desordenados o sin gobierno.
+- Falta de claridad sobre la decisión que se quiere mejorar.
+- Poca alineación entre áreas (TI, riesgo, operaciones, finanzas).
+- Baja adopción por parte del negocio.
+:::
+
+---
+
+## `r fa("comments", fill = "steelblue")` Pregunta
+
+**¿Qué experiencia con IA han tenido, en el trabajo o como clientes, que haya funcionado bien? ¿Y una que haya fallado?**
+
+# Bloque 2: Decisión y Decision Stack
+
+---
+
+## ¿Qué es Decision Science?
+
+::: smaller
+Es el campo interdisciplinario que combina estadística, economía, psicología y negocio para **mejorar decisiones bajo incertidumbre**.
+
+Frente a una herramienta de IA, permite preguntar: **¿qué decisión mejora y cómo lo sabremos?**
+
+**Idea clave:** los datos y los modelos no toman decisiones; las decisiones se diseñan.
+:::
+
+---
+
+## Intuición vs. decisión estructurada
+
+Una solicitud de crédito de consumo, en el límite de la política:
+
+::: columns
+
+::: column
+::: smaller
+**Decisión intuitiva:** el ejecutivo aprueba o rechaza según su impresión. Es rápida, pero difícil de justificar, repetir y evaluar.
+:::
+:::
+
+::: column
+::: smaller
+**Decisión estructurada:** se definen el objetivo, las alternativas (aprobar, rechazar, aprobar un monto menor), la probabilidad de pago y el costo de equivocarse.
+:::
+:::
+
+:::
+
+---
+
+## Sesgos de quien decide
+
+Nuestra racionalidad es **limitada**: poco tiempo, información incompleta y atajos mentales.
+
+::: smaller
+- **Confirmation bias:** buscamos información que confirma lo que creemos.
+- **Anchoring bias:** nos anclamos a un valor inicial (ej.: precio en un "cyber").
+- **Loss aversion:** perder duele más que ganar lo mismo.
+- **Availability heuristic:** sobreestimamos eventos fáciles de recordar.
+
+**Para comentar:** ¿cuál de estos han visto al evaluar un proyecto o una campaña?
+:::
+
+---
+
+## Predecir no es decidir
+
+::: smaller
+Aprobar un crédito, fijar un precio o asignar un portafolio implica **predecir**. Pero decidir requiere además un objetivo, alternativas, los costos de equivocarse y una medición del impacto.
+:::
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_predecir-decidir.svg){.nostretch fig-alt="Datos y modelo producen una predicción, que es un insumo de la decisión junto con el objetivo, las alternativas, los costos del error y la medición" width=88%}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_predecir-decidir.pdf){fig-alt="Datos y modelo producen una predicción, que es un insumo de la decisión junto con el objetivo, las alternativas, los costos del error y la medición" width=90%}
+:::
+
+::: smaller
+**La predicción es un insumo; decidir es elegir qué hacer con ella.**
+:::
+
+---
+
+## The Decision Stack
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_decision-stack.svg){.nostretch fig-alt="Los siete niveles del Decision Stack con su pregunta guía, de la decisión a la acción, partiendo desde arriba" width=80%}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_decision-stack.pdf){fig-alt="Los siete niveles del Decision Stack con su pregunta guía, de la decisión a la acción, partiendo desde arriba" width=90%}
+:::
+
+::: smaller
+**Idea clave:** los proyectos parten por la **decisión**, no por la tecnología.
+:::
+
+::: tiny
+Versión de 7 niveles usada en este curso; es distinta del *Decision Stack* de Martin Eriksson, orientado a estrategia de producto.
+:::
+
+---
+
+## Caso aplicado: aumento de cupo
+
+::: tiny
+| Nivel | En el caso (ilustrativo) |
+|---|---|
+| **1. Decision** | ¿A qué clientes ofrecer más cupo en su tarjeta este mes? |
+| **2. Objective** | Maximizar margen ajustado por riesgo a 12 meses |
+| **3. Alternatives** | No ofrecer, ofrecer +20% u ofrecer +50% |
+| **4. Uncertainty** | ¿Usará el cupo? ¿Subirá su probabilidad de mora? |
+| **5. Models** | Propensión de uso y probabilidad de mora según el cupo |
+| **6. Data** | Uso y pagos previos, disponibles **antes** de la oferta |
+| **7. Action** | Piloto con grupo de control, seguimiento mensual y criterio de detención |
+
+: {tbl-colwidths="[25,75]"}
+:::
+
+**Para discutir:** ¿qué cambia si partimos por "tenemos un modelo, ¿dónde lo usamos?"?
+
+---
+
+## ¿Por qué fallan los proyectos?
+
+::: tiny
+| Problema | Descripción |
+|---|---|
+| Problema mal definido | Modelo construido sin una decisión clara asociada |
+| Métricas de éxito poco claras | El éxito técnico no coincide con el del negocio |
+| Mala calidad de datos | Datos desordenados, incompletos o irrelevantes |
+| Desconexión negocio–analytics | Poco compromiso y expectativas poco realistas |
+| Modelos que no se implementan | No llegan a producción |
+| Falta de experimentación | Se decide "por costumbre", sin evidencia |
+
+: {tbl-colwidths="[35,65]"}
+
+**Regla de oro:** un buen modelo vale cero si no cambia decisiones reales.
+:::
+
+# Bloque 3: Experiencias con IA
+
+---
+
+## Cómo leeremos cada caso
+
+Tres niveles del Decision Stack:
+
+1. **Decision:** ¿qué decisión o tarea mejora?
+2. **Data:** ¿con qué información trabaja?
+3. **Action:** ¿cómo se controla y se mide?
+
+::: tiny
+Las cifras provienen de las propias empresas o de prensa. La lectura con el Stack es una interpretación para la clase.
+:::
+
+---
+
+## Caso 1: Morgan Stanley (asesoría)
+
+::: smaller
+**Qué hicieron:** un asistente basado en GPT-4 para que los asesores consulten cerca de **100.000 documentos** internos (disponible desde 2023).
+
+**Resultado reportado:** más de **98%** de los equipos de asesores lo usa activamente (cifra de la empresa y de OpenAI).
+
+**Lectura:**
+
+- *Decision:* encontrar la información correcta para asesorar.
+- *Data:* conocimiento propio de la firma.
+- *Action:* el asesor sigue siendo quien responde al cliente.
+
+**Pregunta:** ¿uso es lo mismo que valor?
+:::
+
+---
+
+## Caso 2: JPMorgan COiN (contratos)
+
+::: smaller
+**Qué hicieron:** software de *machine learning* para interpretar contratos de crédito comercial (en marcha desde 2016).
+
+**Resultado reportado:** una tarea que tomaba **360.000 horas** anuales de abogados y ejecutivos pasó a resolverse en segundos, con menos errores (Bloomberg, 2017).
+
+**Lectura:**
+
+- *Decision:* qué condiciones contiene cada contrato.
+- *Data:* documentos con estructura relativamente repetitiva.
+- *Action:* ¿quién revisa las excepciones?
+
+**Ojo:** es IA anterior a los LLMs. No todo caso valioso requiere IA generativa.
+:::
+
+---
+
+## Caso 3: Klarna (atención de clientes)
+
+::: smaller
+**2024:** anuncia que su asistente atendió en un mes **2,3 millones** de conversaciones, cerca de **dos tercios** de los chats, un trabajo equivalente a **700 agentes** de tiempo completo.
+
+**2025:** su CEO reconoce que priorizar la automatización afectó la **calidad** y anuncia la vuelta a contratar personas. El modelo pasa a ser **híbrido**: la empresa sigue usando IA intensivamente.
+
+**Lectura:**
+
+- *Objective:* ¿costo, rapidez o calidad de la solución?
+- *Action:* ¿cuándo se deriva a una persona?
+:::
+
+---
+
+## `r fa("comments", fill = "steelblue")` Discusión: tres casos
+
+::: smaller
+**En grupos, 5 minutos:**
+
+1. ¿Cuál de los tres tiene la decisión mejor definida?
+2. ¿Qué métrica le habrían pedido a Klarna **antes** del lanzamiento?
+3. ¿Qué proceso de su organización se parece a alguno? ¿Qué nivel del Stack está más débil?
+:::
+
+# Bloque 4: Los enemigos silenciosos de los datos
+
+---
+
+## Más allá de "datos sucios"
+
+- La mala calidad no es el único problema que hunde un proyecto
+- Hay fallas **estructurales** que pasan una revisión básica y aun así rompen un modelo
+- **No son los sesgos de quien decide:** estos viven **dentro de los datos**, incluso sin intención de discriminar
+
+---
+
+## Tres enemigos frecuentes
+
+::: smaller
+| Enemigo | En una frase |
+|---------------------|--------------------------------------------|
+| **Representación** | Falta un grupo en los datos |
+| **Histórico** | Los datos repiten decisiones injustas del pasado |
+| **Leakage** | El modelo "ve" información que no tendrá disponible en la realidad |
+:::
+
+---
+
+## Enemigo 1: Sesgo de Representación
+
+**Definición:** los datos no representan a toda la población que el modelo afectará.
+
+---
+
+### Caso: Clasificación facial de género (2018)
+
+::: smaller
+- Estudio *Gender Shades* (Buolamwini & Gebru): evaluó clasificadores de género comerciales de **IBM, Microsoft y Face++**
+- Hasta **34,7% de error** en mujeres de piel oscura
+- Máximo **0,8% de error** en hombres de piel clara
+- Los autores mostraron además que bases de referencia usadas en el área tenían mayoritariamente rostros de piel clara
+
+**Riesgo:** un sistema con buen desempeño promedio puede fallar sistemáticamente en un grupo.
+:::
+
+---
+
+### Caso: Modelos de Crédito
+
+::: smaller
+- Un banco entrena su modelo con el historial de clientes que **ya tiene**: mayoritariamente clase media-alta
+- El modelo rechaza más solicitudes de clientes de menores ingresos, **aunque sean buen riesgo**
+- No es que el algoritmo discrimine a propósito: no vio suficientes ejemplos de ese grupo
+
+**Riesgo para el negocio:** discriminación indirecta, mercado no alcanzado, exposición ante el regulador (CMF).
+:::
+
+---
+
+### Cómo detectar el sesgo de representación
+
+**Red flags:** "El modelo funciona bien para el cliente típico" / "Esos grupos son muy pequeños en nuestros datos"
+
+**Test simple:** segmentar por género, edad, zona o nivel socioeconómico. ¿El modelo funciona igual de bien en todos los segmentos?
+
+---
+
+## Enemigo 2: Sesgo Histórico
+
+**Definición:** el modelo aprende de decisiones del pasado y, si eran injustas, las repite a escala.
+
+---
+
+### Caso: Amazon, selección de personal
+
+::: smaller
+- Desde 2014, Amazon desarrolló un algoritmo experimental para evaluar CVs, entrenado con 10 años de postulaciones, mayoritariamente de hombres
+- El algoritmo **aprendió a penalizar a mujeres**
+- Restaba puntaje a CVs con la palabra *"women's"* y a egresadas de dos universidades de mujeres
+- El proyecto se abandonó y el caso se conoció en 2018; Amazon señaló que nunca se usó para evaluar candidatos
+:::
+
+---
+
+### Caso: COMPAS (justicia penal, EE.UU.)
+
+::: tiny
+- Algoritmo propietario usado para estimar riesgo de reincidencia
+- ProPublica (2016): entre quienes **no** reincidieron, las personas negras fueron marcadas como alto riesgo casi **el doble** de veces que las blancas
+- La empresa desarrolladora disputó el análisis: hay distintas definiciones de "justicia" que no siempre se cumplen a la vez
+- La reincidencia se mide con arrestos, que reflejan también dónde y a quién se vigila
+
+**Pregunta abierta:** ¿la variable que usamos para entrenar mide lo que creemos que mide?
+:::
+
+---
+
+### Cómo detectar el sesgo histórico
+
+**Red flags:** "Así lo hemos hecho siempre" / "Usamos el histórico de decisiones o contrataciones"
+
+**Test simple:** ¿de dónde vienen los datos de entrenamiento? ¿Esas decisiones pasadas fueron auditadas o se asumió que eran justas?
+
+---
+
+## Enemigo 3: Data Leakage
+
+**Definición:** el modelo usa al entrenar información que **no estará disponible** al momento de predecir. Parece perfecto en pruebas y falla en producción.
+
+::: {.content-visible when-format="pdf"}
+\newpage
+:::
+
+---
+
+### Caso: Predicción de Fraude
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_leakage-linea-tiempo.svg){.nostretch fig-alt="Línea de tiempo: monto, país y hora se conocen al momento de la transacción; si fue reportado como fraude se sabe días después, por lo que en producción la variable llega vacía" width=85%}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_leakage-linea-tiempo.pdf){fig-alt="Línea de tiempo: monto, país y hora se conocen al momento de la transacción; si fue reportado como fraude se sabe días después, por lo que en producción la variable llega vacía" width=90%}
+:::
+
+
+---
+
+### Cómo detectar leakage
+
+::: smaller
+**Pregunta clave:** *¿toda esta información estaría disponible en el momento exacto en que necesitamos predecir?*
+
+**Red flags:** desempeño muy superior a lo esperable; el resultado que se predice aparece, de alguna forma, entre las variables de entrada.
+
+**Cuidado:** una *accuracy* alta no basta. Si 0,5% de las transacciones es fraude, decir siempre "no es fraude" acierta 99,5% y no detecta ninguno.
+:::
+
+---
+
+## `r fa("comments", fill = "steelblue")` Mini-caso: ¿qué enemigo ven?
+
+::: smaller
+1. Un *scoring* para microempresas se entrena casi solo con negocios de la capital.
+2. Un modelo de mora incluye las llamadas de cobranza hechas durante el período que predice.
+3. Un modelo para asignar ascensos aprende de las promociones de los últimos 15 años.
+
+**3 minutos en parejas:** identifiquen el enemigo y propongan cómo comprobarlo.
+:::
+
+---
+
+## Cuadro de decisión: ¿se aprueba el proyecto?
+
+::: tiny
+| Pregunta | Sí | Con riesgo | No |
+|---|---|---|---|
+| ¿Grupos representados? | Adelante | Limitar alcance | No aprobar |
+| ¿Histórico justo? | Adelante | Auditar y corregir | No aprobar |
+| ¿Sin leakage? | Adelante | Revisar y revalidar | No aprobar |
+| ¿Datos confiables? | Adelante | Invertir antes de lanzar | No aprobar |
+| ¿Monitoreo con responsable? | Adelante | Completar el plan | No aprobar |
+
+: {tbl-colwidths="[34,18,30,18]"}
+
+**Criterio:** un solo "No" bloquea. Cada "Con riesgo" exige plan, responsable y fecha.
+:::
+
+# Cierre
+
+## Actividad 01: auditoría con el Decision Stack
+
+::: smaller
+Escenario: modelo de incumplimiento de créditos de **BancoRetail S.A.**
+
+1. **Evaluación propia**, sin LLM: diagnostiquen los 7 niveles.
+2. **Evaluación con LLM**, usando el prompt entregado.
+3. **Comparación:** ¿qué vio cada evaluación que la otra no?
+
+**Tiempo total:** 20 minutos.
+:::
+
+---
+
+## Tres ideas para llevarse
+
+1. Un caso de uso de IA parte por la **decisión**, no por la herramienta.
+2. El resultado depende de cómo se **mide y controla** después del lanzamiento.
+3. Los datos pueden fallar por **representación, historia o leakage**.
+
+**Próxima clase:** usar la IA en la práctica, dónde falla y cómo gobernarla.
+
+# Referencias
+
+::: {style="font-size: 55%;"}
+Angwin, J., Larson, J., Mattu, S., & Kirchner, L. (2016). Machine bias. *ProPublica*. <https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing>
+
+Buolamwini, J., & Gebru, T. (2018). Gender shades: Intersectional accuracy disparities in commercial gender classification. *Proceedings of the 1st Conference on Fairness, Accountability and Transparency*, 77–91. <http://proceedings.mlr.press/v81/buolamwini18a.html>
+
+Dastin, J. (2018). Amazon scraps secret AI recruiting tool that showed bias against women. *Reuters*. <https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G>
+
+Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. *Econometrica*, 47(2), 263–291.
+
+Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, 185(4157), 1124–1131.
+:::
+
+---
+
+## Referencias de los casos
+
+::: {style="font-size: 55%;"}
+Bloomberg. (2017). JPMorgan software does in seconds what took lawyers 360,000 hours. <https://www.bloomberg.com/news/articles/2017-02-28/jpmorgan-marshals-an-army-of-developers-to-automate-high-finance>
+
+Fast Company. Would you return to a job that tried to replace you with AI? <https://fastcompany.com/91648597/would-you-return-to-a-job-that-tried-to-replace-you-with-ai>
+
+NewVantage Partners. (2023). *Data and Analytics Leadership Executive Survey*. <https://prnewswire.com/news-releases/newvantage-partners-a-wavestone-company-releases-2023-data-and-analytics-leadership-executive-survey-301711081.html>
+
+OpenAI. Morgan Stanley (caso de cliente). <https://openai.com/index/morgan-stanley/>
+:::

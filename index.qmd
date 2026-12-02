@@ -1,6 +1,6 @@
 ---
-title: "Magíster en Administración de Instituciones de Salud "
-subtitle: "Modelos predictivos"
+title: "Data Science & Analytics"
+subtitle: "Experiencias con IA"
 date: last-modified
 lang: es
 format:
@@ -10,4 +10,4 @@ format:
     number-sections: false
 ---
 
-Este será el repositorio de los distintos materiales utilizados en el curso. 
+Este será el repositorio de los distintos materiales utilizados en el módulo. 

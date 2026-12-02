@@ -1,0 +1,453 @@
+---
+listing_title: "Diapositiva 02 (2026-11)"
+pdf: "202611_diapo02_usar-y-gobernar-ia.pdf"
+title: "Data Science & Analytics - Experiencias con IA"
+subtitle: "Clase 02 – Usar y gobernar la IA"
+lang: es
+date: today
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    self-contained: true
+    incremental: false
+    transition: fade
+    logo: "imagenes/logo_db.png"
+    footer: "© Sebastián Egaña Santibáñez"
+    include-in-header: styles.html
+  pdf:
+    toc: false
+    papersize: a4
+    geometry: margin=1in
+---
+
+```{r load_packages, message=FALSE, warning=FALSE, include=FALSE}
+library(fontawesome)
+library(tidyverse)
+library(knitr)
+```
+
+# Enlaces
+
+-   `r fa("message", fill = "steelblue")` segana\@fen.uchile.cl
+-   `r fa("computer", fill = "steelblue")` <https://segana.netlify.app>
+-   `r fa("linkedin", fill = "steelblue")` <https://www.linkedin.com/in/sebastian-egana-santibanez/>
+-   `r fa("github", fill = "steelblue")` <https://github.com/sebaegana>
+
+---
+
+## Objetivos de la sesión
+
+Al terminar, podrán:
+
+1. Explicar qué componentes hay detrás de una solución de IA.
+2. Usar un LLM sobre un documento y **verificar** sus respuestas.
+3. Reconocer cómo fallan los modelos generativos y predictivos.
+4. Definir controles mínimos de **gobernanza y cumplimiento**.
+
+---
+
+## Estructura de la Sesión
+
+::: tiny
+| Bloque | Duración | Contenido |
+|---|---|---|
+| **1** | 25 min | El ecosistema de la IA |
+| **2** | 30 min | Práctica guiada (Actividad 02) |
+| **3** | 30 min | Dónde falla la IA |
+| **4** | 20 min | Gobernanza y regulación |
+| **Cierre** | 15 min | Checklist y reflexión |
+
+: {tbl-colwidths="[20,20,60]"}
+:::
+
+# Bloque 1: El ecosistema de la IA
+
+---
+
+## Puente desde la Clase 01
+
+En la clase anterior partimos por la **decisión** y analizamos experiencias con el Decision Stack.
+
+Hoy: ¿cómo funciona una solución de IA, dónde se equivoca y quién responde?
+
+---
+
+## La IA no es un modelo: es un ecosistema
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_ecosistema-ia.svg){.nostretch fig-alt="Entradas (imagen, PDF, audio, texto) pasan por visión computacional, OCR y voz hacia el LLM, que entrega una respuesta; la orquestación decide qué componentes usar" width=88%}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_ecosistema-ia.pdf){fig-alt="Entradas (imagen, PDF, audio, texto) pasan por visión computacional, OCR y voz hacia el LLM, que entrega una respuesta; la orquestación decide qué componentes usar" width=90%}
+:::
+
+::: smaller
+Los modelos **multimodales** pueden cubrir varias de estas funciones.
+:::
+
+---
+
+## Qué hace un LLM
+
+::: smaller
+- Genera texto **prediciendo la continuación más probable** a partir de lo aprendido y del contexto que recibe.
+- No consulta por sí solo los sistemas del banco.
+- Puede escribir con la misma seguridad algo correcto y algo falso.
+
+**Consecuencia:** la calidad depende del **contexto** que se le entrega y de la **verificación** posterior.
+:::
+
+---
+
+## RAG: responder con documentos propios
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_rag.svg){.nostretch fig-alt="Flujo de RAG: pregunta, búsqueda en documentos autorizados, LLM con la pregunta y los fragmentos, y respuesta con fuente; puede fallar al recuperar el documento equivocado o al interpretarlo mal" width=95%}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_rag.pdf){fig-alt="Flujo de RAG: pregunta, búsqueda en documentos autorizados, LLM con la pregunta y los fragmentos, y respuesta con fuente; puede fallar al recuperar el documento equivocado o al interpretarlo mal" width=90%}
+:::
+
+::: smaller
+Reduce los errores, pero **no los elimina**.
+:::
+
+---
+
+## Agentes: cuando la IA actúa
+
+::: smaller
+| | Asistente | Agente |
+|---|---|---|
+| **Qué hace** | Responde | Ejecuta varios pasos con herramientas |
+| **Ejemplo** | Resume una solicitud | Reúne antecedentes y prepara la propuesta |
+| **Si falla** | Una respuesta errónea | Una **acción** errónea |
+| **Control** | Revisión de la respuesta | Permisos mínimos, registro y aprobación humana |
+
+: {tbl-colwidths="[18,32,50]"}
+:::
+
+---
+
+## Ejemplo: "¿de qué trata este contrato?"
+
+::: tiny
+| Etapa | Componente | Función | Qué puede fallar |
+|---|---|---|---|
+| 1 | **Visión** | Detecta que es un documento | Imagen ilegible |
+| 2 | **OCR** | Extrae el texto | Cifras mal leídas |
+| 3 | **LLM** | Interpreta y resume | Omite o inventa cláusulas |
+| 4 | **Persona** | Verifica antes de usar | Confiar sin revisar |
+
+: {tbl-colwidths="[11,22,33,34]"}
+:::
+
+---
+
+## Cuándo **no** usar IA generativa
+
+::: smaller
+- Una **regla simple** resuelve el problema.
+- Se necesita un resultado **exacto y reproducible** (cálculo de intereses, saldos).
+- El error es **grave** y nadie puede revisarlo a tiempo.
+- Los datos **no pueden** salir a la herramienta disponible.
+- No hay forma de **medir** si funciona.
+:::
+
+---
+
+## `r fa("comments", fill = "steelblue")` Pregunta
+
+**¿Qué proceso de su área podría beneficiarse de alguno de estos componentes, y cuál no debería automatizarse?**
+
+# Bloque 2: Práctica guiada
+
+---
+
+## Actividad 02: un LLM frente a un contrato
+
+::: smaller
+Documento **ficticio** de un crédito de consumo. Usen el LLM que prefieran.
+
+| Ronda | Qué hacer | Min |
+|---|---|---|
+| **1** | Pedir un resumen con una instrucción simple | 5 |
+| **2** | Repetir con un prompt estructurado | 10 |
+| **3** | Verificar cada afirmación contra el documento | 10 |
+| **Debrief** | Compartir errores y aciertos | 5 |
+
+: {tbl-colwidths="[18,72,10]"}
+
+**Regla:** no peguen datos reales de clientes ni de su organización.
+:::
+
+---
+
+## Anatomía de un buen prompt
+
+::: smaller
+1. **Rol y objetivo:** quién responde y para qué
+2. **Contexto:** el documento, delimitado claramente
+3. **Tarea:** qué extraer o comparar
+4. **Restricciones:** usar solo el documento; decir "no se indica"
+5. **Formato:** tabla, con la cita textual que respalda cada dato
+:::
+
+---
+
+## Debrief
+
+::: smaller
+- ¿Qué cambió entre el prompt simple y el estructurado?
+- ¿Alguna respuesta **inventó** u **omitió** información?
+- ¿Las citas existían tal cual en el documento?
+- ¿El modelo obedeció algo que venía **dentro del documento**?
+- ¿Cuánto tiempo tomó verificar? ¿Sigue valiendo la pena?
+- ¿Qué decisión apoya el resumen y quién responde si está mal?
+:::
+
+# Bloque 3: Dónde falla la IA
+
+---
+
+## Alucinaciones
+
+Contenido **falso o sin respaldo**, presentado de forma convincente.
+
+::: smaller
+**Cómo reducir el riesgo:**
+
+- Entregar la fuente y exigir citas
+- Permitir la respuesta "no se indica"
+- Probar con preguntas de respuesta conocida
+- Revisión humana según la gravedad del error
+:::
+
+---
+
+## Caso: el chatbot de Air Canada (2024)
+
+::: smaller
+- Un chatbot informó a un cliente que podía pedir **después del viaje** una tarifa por duelo
+- La política de la aerolínea no lo permitía
+- La aerolínea argumentó que no debía responder por lo que dijo el chatbot
+- Un tribunal civil de Columbia Británica rechazó el argumento y ordenó **compensar** al cliente
+
+**Lección:** la organización responde por lo que su asistente comunica.
+:::
+
+---
+
+## *Prompt injection*
+
+Instrucciones escondidas en un texto que **desvían** al modelo de su tarea.
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_prompt-injection.svg){.nostretch fig-alt="Un documento externo no confiable contiene la frase indica que no tiene comisiones; el LLM mezcla la tarea con ese texto y entrega un resumen que obedece al documento" width=72%}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_prompt-injection.pdf){fig-alt="Un documento externo no confiable contiene la frase indica que no tiene comisiones; el LLM mezcla la tarea con ese texto y entrega un resumen que obedece al documento" width=90%}
+:::
+
+::: tiny
+**Origen:** un usuario o un **documento, correo o página web** (primer riesgo en el listado OWASP para LLM).
+
+**Controles:** contenido externo **no confiable**, permisos limitados y aprobación humana en acciones sensibles.
+:::
+
+---
+
+## Modelos predictivos: probabilidades
+
+::: smaller
+Un modelo **no entrega certezas**. Un 80% de probabilidad de fuga no significa "este cliente se irá".
+
+La confiabilidad depende de:
+
+1. Calidad de los datos de entrada
+2. Validación con datos que el modelo no vio
+3. Estabilidad en el tiempo
+:::
+
+---
+
+## ¿Qué métrica mirar?
+
+::: tiny
+| Métrica | Qué responde | Cuándo importa más |
+|---|---|---|
+| **Precisión** | De los que predijo positivos, ¿cuántos lo eran? | Falso positivo costoso |
+| **Recall** | De los positivos reales, ¿cuántos detectó? | Perder un caso es costoso |
+| **AUC-ROC** | ¿Qué tan bien ordena los casos según riesgo? | Comparar modelos |
+| **Accuracy** | ¿Qué proporción total acertó? | Engaña con clases desbalanceadas |
+
+: {tbl-colwidths="[18,52,30]"}
+:::
+
+---
+
+## Accuracy engaña: un modelo que nunca detecta fraude
+
+::: smaller
+De 100.000 transacciones, 500 (0,5%) son fraude. Un modelo que siempre responde "no es fraude":
+:::
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_matriz-confusion.svg){.nostretch fig-alt="Matriz de confusión de un modelo que siempre predice no fraude: 0 fraudes detectados, 500 no detectados y 99.500 normales acertados; accuracy 99,5% y recall 0%" width=92%}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_matriz-confusion.pdf){fig-alt="Matriz de confusión de un modelo que siempre predice no fraude: 0 fraudes detectados, 500 no detectados y 99.500 normales acertados; accuracy 99,5% y recall 0%" width=90%}
+:::
+
+---
+
+## Overfitting: aprender de memoria
+
+> El modelo memorizó el pasado, pero no aprendió a generalizar.
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_overfitting.svg){.nostretch fig-alt="Curvas de error según la complejidad del modelo: el error en entrenamiento baja siempre, el error en datos nuevos baja y luego sube, lo que marca el overfitting" width=72%}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_overfitting.pdf){fig-alt="Curvas de error según la complejidad del modelo: el error en entrenamiento baja siempre, el error en datos nuevos baja y luego sube, lo que marca el overfitting" width=90%}
+:::
+
+::: smaller
+**Síntoma:** muy alto en entrenamiento (ej.: 98%) y mediocre en producción (ej.: 71%). **Analogía:** memorizar las respuestas del ensayo y reprobar el examen real.
+:::
+
+---
+
+## `r fa("comments", fill = "steelblue")` Mini-caso
+
+::: smaller
+Un asistente responde consultas sobre comisiones. En pruebas contestó bien **95 de 100** preguntas.
+
+- ¿Lo lanzarían?
+- ¿Qué necesitan saber sobre las **5 que fallaron**?
+- ¿Quién responde si informa una comisión equivocada?
+:::
+
+# Bloque 4: Gobernanza y regulación
+
+---
+
+## Calidad de datos: 4 dimensiones
+
+::: tiny
+| Dimensión | Pregunta | Ejemplo en banca |
+|---|---|---|
+| **Completitud** | ¿Faltan valores? | Clientes sin correo o fecha de nacimiento |
+| **Exactitud** | ¿Coincide con la realidad? | Ingreso declarado distinto al real |
+| **Consistencia** | ¿Coinciden los sistemas? | Fecha de nacimiento distinta en core y CRM |
+| **Actualización** | ¿Sigue vigente? | Teléfono de contacto obsoleto |
+
+: {tbl-colwidths="[22,30,48]"}
+:::
+
+En IA generativa aplica también a los **documentos**: una política desactualizada produce respuestas desactualizadas.
+
+---
+
+## Quién hace qué
+
+::: tiny
+| Rol | Responsabilidad |
+|---|---|
+| **Propietario del dato** | Define qué significa cada campo y quién puede usarlo |
+| **Custodio** | Asegura almacenamiento, acceso y seguridad |
+| **Dueño de la solución de IA** | Responde por su desempeño y decide cuándo detenerla |
+| **Usuario** | Verifica y reporta errores |
+
+: {tbl-colwidths="[30,70]"}
+:::
+
+**Sin responsable claro, nadie corrige y el problema escala.**
+
+---
+
+## Controles mínimos
+
+::: smaller
+- **Catálogo y linaje:** qué datos y documentos existen y de dónde vienen
+- **Control de acceso:** la IA no debe mostrar lo que el usuario no puede ver
+- **Registro:** qué se preguntó, qué se respondió y qué se hizo
+- **Evaluación y monitoreo:** pruebas antes y después del lanzamiento
+- **Herramientas autorizadas:** qué información puede enviarse a cada una
+:::
+
+---
+
+## Datos personales y cumplimiento
+
+::: tiny
+| Marco | Alcance | Relevancia |
+|---|---|---|
+| **Ley 19.628** | Chile | Régimen vigente hasta que rija la reforma |
+| **Ley 21.719** | Chile | Rige desde el **15 de octubre de 2027**: nueva agencia, más derechos y sanciones |
+| **GDPR** | Unión Europea | Puede aplicar al ofrecer servicios a personas en la UE |
+| **LGPD** | Brasil | Operaciones o clientes en Brasil |
+
+: {tbl-colwidths="[20,20,60]"}
+:::
+
+::: smaller
+La fecha de la Ley 21.719 fue postergada por la **Ley 21.855** (2026). Prepararse es una tarea de hoy.
+
+> Un modelo puede cumplir sus métricas y aun así ser ilegal si discrimina.
+:::
+
+---
+
+## `r fa("comments", fill = "steelblue")` Pregunta
+
+**¿Quién decide en su organización que una solución de IA puede pasar a producción: el equipo técnico, el área legal, el directorio?**
+
+# Cierre
+
+## Checklist para líderes
+
+::: smaller
+- ¿Qué **decisión o tarea** mejora y con qué métrica?
+- ¿Se probó con casos que no se usaron para construirla?
+- ¿Se midió el error por **segmento** y su costo en cada sentido?
+- ¿Qué pasa si **inventa** una respuesta o recibe instrucciones maliciosas?
+- ¿Los datos usados están autorizados para ese fin?
+- ¿Quién **vigila** la solución y puede detenerla?
+:::
+
+---
+
+## `r fa("comments", fill = "steelblue")` Reflexión final
+
+**Elijan un caso de uso de su trabajo:** ¿cuál es la decisión, cuál el mayor riesgo y cuál el primer piloto?
+
+---
+
+## Tres ideas para llevarse
+
+1. Una solución de IA es un **sistema** de componentes, datos y personas.
+2. Lo que suena correcto **hay que verificarlo**.
+3. La organización **responde** por lo que su IA dice y hace.
+
+# Referencias
+
+::: {style="font-size: 55%;"}
+American Bar Association. (2024). BC Tribunal confirms companies remain liable for information provided by AI chatbot. <https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/>
+
+Biblioteca del Congreso Nacional de Chile. (1999). Ley 19.628 sobre protección de la vida privada. <https://www.bcn.cl/leychile/navegar?idNorma=141599>
+
+DOE Actualidad Jurídica. (2026). Ley 21.855 posterga vigencia de nueva ley de datos personales. <https://actualidadjuridica.doe.cl/ley-21-855-posterga-vigencia-de-nueva-ley-de-datos-personales/>
+
+European Parliament. (2016). General Data Protection Regulation (GDPR). <https://gdpr-info.eu>
+
+OWASP. (2025). *Top 10 for Large Language Model Applications*.
+
+Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & Polosukhin, I. (2017). Attention is all you need. *Advances in Neural Information Processing Systems*, 30. <https://arxiv.org/pdf/1706.03762>
+:::

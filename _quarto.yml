@@ -1,9 +1,16 @@
 project:
   type: website
   output-dir: docs
+  # Solo se publica lo listado: evita publicar evaluaciones/ (contiene la pauta)
+  render:
+    - "*.qmd"
+    - "clases/*.qmd"
+  resources:
+    - "clases/*.txt"
+    - "clases/*_laminas.pdf"
 
 website:
-  title: "Curso Modelos predictivos"
+  title: "Data Science & Analytics - Experiencias con IA"
   navbar:
     left:
       - text: "Inicio"

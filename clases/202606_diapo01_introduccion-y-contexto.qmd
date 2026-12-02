@@ -3,7 +3,6 @@ listing_title: "Diapositiva 01 (2026-06)"
 pdf: "202606_diapo01_introduccion-y-contexto.pdf"
 title: "Data Science y Analytics en Servicios Financieros"
 subtitle: "Clase 01 – Introducción y Contexto"
-institution: 'Lorem ipsum'
 lang: es
 date: today
 format:
@@ -37,18 +36,31 @@ library(knitr)
 
 ---
 
+## Objetivos de la sesión
+
+Al terminar, podrán:
+
+1. Formular un proyecto de datos a partir de la **decisión** que busca mejorar.
+2. Reconocer **sesgos cognitivos** que afectan decisiones financieras.
+3. Auditar un proyecto con el **Decision Stack**.
+4. Detectar sesgo de **representación**, sesgo **histórico** y ***data leakage***.
+
+---
+
 ## Estructura de la Sesión
 
 ::: tiny
 | Bloque | Duración | Contenido |
 |---|---|---|
-| **1** | 20 min | Contexto y motivación |
-| **2** | 35 min | Decision Science |
-| **3** | 20 min | Framework organizacional |
+| **1** | 15 min | Contexto y motivación |
+| **2** | 30 min | Decision Science |
+| **3** | 25 min | Framework organizacional |
 | **4** | 30 min | Enemigos silenciosos de los datos |
-:::
+| **Actividad** | 15 min | Auditoría con el Decision Stack |
+| **Cierre** | 5 min | Ideas clave y próxima clase |
 
----
+: {tbl-colwidths="[20,20,60]"}
+:::
 
 # Bloque 1: Contexto y motivación
 
@@ -56,8 +68,8 @@ library(knitr)
 
 ## Contexto actual
 
-- El volumen global de datos crece a más de **40% anual** (IDC, 2024).
-- Sin embargo, solo ~**30%** de las empresas afirma ser realmente *data-driven* (McKinsey, 2023).
+- El volumen de datos disponibles crece de forma acelerada.
+- Sin embargo, solo **23,9%** de las grandes empresas encuestadas se declara *data-driven* (NewVantage Partners, 2023).
 - El valor no está en acumular datos, sino en **transformarlos en decisiones**.
 - La complejidad actual exige modelos predictivos, arquitecturas modernas
   y procesos guiados por evidencia.
@@ -70,14 +82,14 @@ library(knitr)
 
 ## Rol de la IA
 
-:::tiny
+::: smaller
 
 - La IA permite **extraer patrones, predecir comportamientos y automatizar decisiones**.
 - Integra datos estructurados y no estructurados  
   (texto, audio, imágenes, PDFs, transacciones, logs).
-- Los modelos actuales (ML + LLMs) permiten:
+- Los modelos actuales (*machine learning* + LLMs) permiten:
   - Extraer señales desde fuentes no tradicionales.
-  - Recuperar + generar contenido (RAG).
+  - Responder con documentos propios: un **LLM** (modelo de lenguaje) apoyado en **RAG** (busca la información y luego redacta).
   - Acelerar la **velocidad y calidad** de las decisiones.
 - Objetivo central: **reducir incertidumbre** y mejorar resultados.
 
@@ -87,7 +99,7 @@ library(knitr)
 
 ## ¿Por qué es difícil ser data-driven?
 
-:::tiny
+::: smaller
 
 - No es un problema técnico: es un problema **organizacional y cultural**.
 - Obstáculos frecuentes:
@@ -104,102 +116,67 @@ library(knitr)
 
 ## `r fa("comments", fill = "steelblue")` Pregunta
 
-:::tiny
 En su experiencia (laboral o como clientes): **¿qué institución les ha sorprendido por usar bien los datos, y cuál por usarlos mal?**
-:::
-
----
 
 # Bloque 2: Decision Science
 
 ---
 
-## Instituciones basadas en datos
-
-:::tiny
-
-La diferencia entre decisiones **intuitivas** y decisiones **basadas en datos** es crítica.
-
-Ejemplo cotidiano:
-
-Elegir entre dos ofertas laborales (mayor salario vs. mejor calidad de vida).  
-Podemos decidir por instinto o mediante una **evaluación sistemática** de factores.
-
-Una organización data-driven hace lo mismo:
-
-- define el problema
-- recopila evidencia
-- evalúa escenarios
-- elige la opción con **mayor retorno esperado**
-- reduce el espacio de incertidumbre
-
-Este es el territorio de **Decision Science**.
-
-:::
-
----
-
 ## ¿Qué es Decision Science?
 
-:::tiny
-
+::: smaller
 La *Decision Science* es el campo interdisciplinario que:
 
 - Combina estadística, economía, psicología, modelos computacionales y negocio.
 - Crea procesos estructurados para **mejorar decisiones bajo incertidumbre**.
-- Traduce datos + modelos en **acciones concretas** que generan impacto.
-- Permite diseñar decisiones que sean:
-  - informadas,
-  - repetibles,
-  - medibles,
-  - alineadas a objetivos estratégicos.
+- Traduce datos + modelos en **acciones concretas**.
+- Busca decisiones **informadas, repetibles, medibles** y alineadas a la estrategia.
 
-**Idea clave:**  
-Los datos no toman decisiones, las decisiones se diseñan.
-
+**Idea clave:** los datos no toman decisiones; las decisiones se diseñan.
 :::
 
 ---
 
-## Ejemplo cotidiano de decisión
+## Intuición vs. decisión estructurada
 
-Considera dos opciones:
-
-- **Oferta A:** mayor salario, pero requiere relocalización.  
-- **Oferta B:** menor salario, pero mejor equilibrio vida/trabajo.
-
----
-
-¿Cómo decides?
-
-Puedes:
+Una solicitud de crédito de consumo, en el límite de la política:
 
 ::: columns
 
 ::: column
-:::tiny
-🧠 Decisión intuitiva: Una decisión tomada desde el instinto: rápida, emocional, y dependiente de cómo te sientes en ese momento. No requiere estructura, pero puede ser difícil de justificar o repetir.
+::: smaller
+**Decisión intuitiva:** el ejecutivo aprueba o rechaza según su impresión. Es rápida, pero difícil de justificar, repetir y evaluar.
 :::
 :::
 
 ::: column
-
-:::tiny
-📊 Decisión estructurada: Una decisión diseñada: define claramente qué factores importan (salario, familia, transporte, salud) y cómo se relacionan entre sí.  
-Permite comparar escenarios, pensar en los riesgos y visualizar los compromisos que implica cada alternativa.
+::: smaller
+**Decisión estructurada:** se definen el objetivo, las alternativas (aprobar, rechazar, aprobar un monto menor), la probabilidad de pago y el costo de equivocarse.
+:::
 :::
 
 :::
 
-:::
+Lo mismo aplica al fijar un precio o asignar un portafolio.
 
-Esto mismo escala al mundo financiero: aprobar un crédito, fijar un precio, asignar un portafolio. Todo requiere **criterios**, **escenarios**, **riesgo**, **datos**.
+---
+
+## Sobre la racionalidad limitada
+
+La teoría clásica supone información completa, capacidad ilimitada de cálculo y preferencias claras. En la práctica:
+
+1. **Tenemos límites cognitivos.**
+2. **La información es incompleta.**
+3. **Operamos bajo presión de tiempo.**
+4. **Las emociones y el riesgo percibido influyen.**
+
+Es la idea de **racionalidad limitada** (Herbert Simon): modelos y datos ayudan a compensar esas limitaciones.
 
 ---
 
 ## Sesgos más allá de los datos
 
-Incluso con modelos y datos perfectos, los seres humanos tenemos sesgos que afectan la decisión:
+Incluso con buenos modelos y datos, las personas tenemos sesgos que afectan la decisión:
 
 - **Confirmation bias:** buscamos información que confirma lo que creemos.
 - **Anchoring bias:** nos quedamos anclados a un valor inicial (ej.: precio en un “cyber”).
@@ -210,13 +187,13 @@ Incluso con modelos y datos perfectos, los seres humanos tenemos sesgos que afec
 
 ## `r fa("comments", fill = "steelblue")` Pregunta
 
-:::tiny
-**¿A alguien le ha pasado el anchoring bias** comprando algo en un Cyber/Black Friday, **o el loss aversion** al no vender una acción que bajó de precio?
-:::
+**¿A alguien le ha pasado el *anchoring bias*** comprando algo en un Cyber/Black Friday, **o el *loss aversion*** al no vender una acción que bajó de precio?
 
 ---
 
-Estos sesgos están presentes en:
+## Sesgos en decisiones financieras
+
+Estos sesgos aparecen en:
 
 - decisiones de riesgo
 - inversiones
@@ -227,72 +204,47 @@ Estos sesgos están presentes en:
 
 ---
 
-## Sobre la racionalidad limitada
-
-La teoría asume decisiones racionales:  
-
-- información completa
-- tiempo infinito
-- sin emociones
-- sin sesgos
-
----
-
-La realidad es distinta:
-
-1. **Tenemos límites cognitivos.**  
-2. **Disponemos de información incompleta.**  
-3. **Operamos bajo presión de tiempo.**  
-4. **Emociones y riesgo percibido influyen.**
-
-Por eso la toma de decisiones ocurre en un contexto de **racionalidad limitada**, donde los modelos y los datos ayudan a compensar nuestras limitaciones.
-
----
-
 ## El método científico como base
 
 El método científico propone un ciclo estructurado:
 
-1. **Observación**  
-2. **Planteamiento de hipótesis**  
-3. **Experimentación / Medición**  
-4. **Análisis de resultados**  
+1. **Observación**
+2. **Planteamiento de hipótesis**
+3. **Experimentación / Medición**
+4. **Análisis de resultados**
 5. **Conclusión**
 
 ---
 
-En Decision Science este ciclo se aplica a decisiones:
+## El ciclo aplicado a decisiones
 
-- Las hipótesis = propuestas de acción.  
-- Los experimentos = pilotos, A/B testing, simulaciones.  
-- El análisis = evidencia cuantitativa sobre qué funciona.  
+- Las hipótesis = propuestas de acción.
+- Los experimentos = pilotos, A/B testing, simulaciones.
+- El análisis = evidencia cuantitativa sobre qué funciona.
 
 No se trata de “tener razón”, sino de **aprender**.
 
 ---
 
-## Toda decisión es una predicción
+## Toda decisión implica una predicción
 
-Cada decisión —en salud, finanzas o negocios— implica una predicción:
-
-- Aprobar un crédito → predicción de pago/no pago.  
-- Determinar un precio → predicción de demanda.  
-- Asignar un portafolio → predicción de retornos y riesgos.  
+- Aprobar un crédito → predicción de pago/no pago.
+- Determinar un precio → predicción de demanda.
+- Asignar un portafolio → predicción de retornos y riesgos.
 - Aceptar un trabajo → predicción de bienestar futuro.
 
 ---
 
+## Predecir no es decidir
+
 Una buena decisión requiere:
 
-- datos
-- modelos
-- escenarios
-- estimar incertidumbre
-- medir impacto
+- una **predicción**: datos, modelos, escenarios e incertidumbre
+- un **objetivo**: qué significa un mejor resultado
+- los **costos** de equivocarse en cada sentido
+- una **medición** del impacto
 
-**El reto no es decidir, sino predecir mejor.** Y hacerlo de forma **sistemática**.
-
----
+**Predecir es un insumo; decidir es elegir qué hacer con esa predicción.**
 
 # Bloque 3: Framework organizacional
 
@@ -300,57 +252,85 @@ Una buena decisión requiere:
 
 ## The Decision Stack
 
-:::tiny
+Para que los datos generen impacto, se comienza **arriba**, en la decisión:
 
-Para que los datos generen impacto, se debe comenzar **arriba**, en la decisión:
+::: tiny
+| Nivel | Pregunta |
+|---|---|
+| **1. Decision** | ¿Qué decisión específica vamos a mejorar? |
+| **2. Objective** | ¿Qué significa “mejor”? ¿Retorno, riesgo, conversión? |
+| **3. Alternatives** | ¿Qué políticas, reglas, modelos o precios comparamos? |
+| **4. Uncertainty** | ¿Qué no sabemos y cómo lo cuantificamos? |
 
-1. **Decision**  
-   - ¿Qué decisión específica vamos a mejorar?
-
-2. **Objective**  
-   - ¿Qué significa “mejor”?  
-   - ¿Mayor retorno? ¿Menor riesgo? ¿Mayor conversión?
-
-3. **Alternatives**  
-   - Distintas políticas, reglas, modelos, precios.
-
+: {tbl-colwidths="[30,70]"}
 :::
 
 ---
 
-:::tiny
+## The Decision Stack (continuación)
 
-4. **Uncertainty**  
-   - ¿Qué no sabemos?  
-   - ¿Cómo lo cuantificamos?
+| Nivel | Pregunta |
+|---|---|
+| **5. Models** | ¿Qué herramientas reducen esa incertidumbre? |
+| **6. Data** | ¿Qué datos necesitamos? Son insumo, no punto de partida. |
+| **7. Action** | ¿Cómo se implementa y se monitorea? |
 
-5. **Models**  
-   - Herramientas para reducir incertidumbre.
+: {tbl-colwidths="[30,70]"}
 
-6. **Data**  
-   - Datos como insumo, no como punto de partida.
+**Idea clave:** los proyectos exitosos empiezan por la **decisión**, no por los datos.
 
-7. **Action**  
-   - Implementación y monitoreo.
+::: tiny
+Versión de 7 niveles usada en este curso; es distinta del *Decision Stack* de Martin Eriksson, orientado a estrategia de producto.
+:::
 
-**Idea clave:**
-Los proyectos exitosos empiezan por la **decisión**, no por los datos. En la práctica, esto se traduce en un ciclo simple: **definir el problema → reunir y priorizar datos → evaluar alternativas → implementar y medir**.
+---
 
+## Caso aplicado: aumento de cupo
+
+::: smaller
+| Nivel | En el caso (ilustrativo) |
+|---|---|
+| **1. Decision** | ¿A qué clientes ofrecer más cupo en su tarjeta este mes? |
+| **2. Objective** | Maximizar margen ajustado por riesgo a 12 meses |
+| **3. Alternatives** | No ofrecer, ofrecer +20% u ofrecer +50% |
+| **4. Uncertainty** | ¿Usará el cupo? ¿Subirá su probabilidad de mora? |
+:::
+
+---
+
+## Caso aplicado (continuación)
+
+::: smaller
+| Nivel | En el caso (ilustrativo) |
+|---|---|
+| **5. Models** | Propensión de uso y probabilidad de mora según el cupo |
+| **6. Data** | Uso y pagos previos, disponibles **antes** de la oferta |
+| **7. Action** | Piloto con grupo de control, seguimiento mensual y criterio de detención |
+
+**Para discutir:** ¿qué cambia si partimos por “tenemos muchos datos, ¿qué hacemos con ellos?”
 :::
 
 ---
 
 ## Triaging y calidad de datos
 
-No todos los datos valen la pena: hay que priorizar los que tengan **impacto potencial, disponibilidad, costo razonable y alineación con la decisión** — y validar que estén completos, vigentes y libres de outliers antes de usarlos.
+No todos los datos valen la pena. Se priorizan según:
 
-> Buenos datos → buenos modelos → mejores decisiones. (Más adelante veremos qué falla cuando esto no se cumple.)
+- **impacto potencial** en la decisión
+- **disponibilidad** al momento de decidir
+- **costo** razonable
+
+Antes de usarlos: validar que estén **completos** y **vigentes**, y **revisar los valores atípicos** (en fraude, el atípico puede ser la señal).
+
+::: {.content-visible when-format="pdf"}
+\newpage
+:::
 
 ---
 
 ## ¿Por qué fallan los proyectos data-driven?
 
-:::tiny
+::: tiny
 
 Las causas más comunes:
 
@@ -364,11 +344,11 @@ Las causas más comunes:
 | Modelos que no se implementan      | Quedan en notebooks y no llegan a producción              |
 | Falta de cultura de experimentación | Decisiones que se toman “por costumbre”, sin evidencia    |
 
+: {tbl-colwidths="[35,65]"}
+
 **Regla de oro:** Un buen modelo vale cero si no cambia decisiones reales.
 
 :::
-
----
 
 # Bloque 4: Los enemigos silenciosos de los datos
 
@@ -402,15 +382,15 @@ Poco visibles para quien no es técnico:
 
 ---
 
-### Caso: Reconocimiento Facial (2018)
+### Caso: Clasificación facial de género (2018)
 
-:::smaller
-- Estudio *Gender Shades* (Buolamwini & Gebru, MIT): evaluó los sistemas de Google, Amazon y Microsoft
-- **34% de error** en rostros de mujeres de piel oscura
-- **0.7% de error** en rostros de hombres de piel clara
-- Causa: los modelos se entrenaron mayoritariamente con rostros de personas blancas
+::: smaller
+- Estudio *Gender Shades* (Buolamwini & Gebru): evaluó clasificadores de género comerciales de **IBM, Microsoft y Face++**
+- Hasta **34,7% de error** en mujeres de piel oscura
+- Máximo **0,8% de error** en hombres de piel clara
+- Los autores mostraron además que bases de referencia usadas en el área tenían mayoritariamente rostros de piel clara
 
-**Impacto real:** sistemas de control de acceso que dejan afuera a personas con piel oscura; uso policial que falla en identificar correctamente a personas afrodescendientes.
+**Riesgo:** un sistema con buen desempeño promedio puede fallar sistemáticamente en un grupo.
 :::
 
 ---
@@ -429,11 +409,9 @@ Poco visibles para quien no es técnico:
 
 ### Cómo detectarlo
 
-:::tiny
 **Red flags:** "El modelo funciona bien para el cliente típico" / "Esos grupos son muy pequeños en nuestros datos, no importa"
 
 **Test simple:** segmentar el dataset por género, edad, zona geográfica, nivel socioeconómico → ¿el modelo funciona igual de bien en todos los segmentos? Si no, hay sesgo de representación.
-:::
 
 ---
 
@@ -446,33 +424,32 @@ Poco visibles para quien no es técnico:
 ### Caso: Amazon Hiring Algorithm (2014–2018)
 
 :::smaller
-- Amazon construyó un algoritmo para filtrar CVs, entrenado con 10 años de contrataciones en tecnología
-- Como históricamente se contrataba a más hombres en esas áreas, el algoritmo **aprendió a penalizar a mujeres**
-- Llegó a rechazar CVs que mencionaban *"women's chess club"* o colegios solo de mujeres
-- Amazon descontinuó el proyecto en 2018, por riesgo reputacional y legal
+- Desde 2014, Amazon desarrolló un algoritmo experimental para evaluar CVs, entrenado con 10 años de postulaciones, mayoritariamente de hombres
+- El algoritmo **aprendió a penalizar a mujeres**
+- Restaba puntaje a CVs con la palabra *“women's”* (como *“women's chess club captain”*) y a egresadas de dos universidades de mujeres
+- El proyecto se abandonó y el caso se conoció en 2018; Amazon señaló que nunca se usó para evaluar candidatos
 :::
 
 ---
 
 ### Caso: COMPAS (Sistema de Justicia Criminal, EE.UU.)
 
-:::smaller
-- Algoritmo usado para predecir reincidencia, entrenado con datos históricos de arrestos
-- El sistema penal históricamente arresta más a población afrodescendiente
-- El algoritmo predijo **más reincidencia en ese grupo** — lógica circular: ¿predice crimen, o predice a quién arrestan?
+::: tiny
+- Algoritmo propietario usado en EE.UU. para estimar riesgo de reincidencia
+- ProPublica (2016): entre quienes **no** reincidieron, las personas negras fueron marcadas como alto riesgo casi **el doble** de veces que las blancas
+- La empresa desarrolladora disputó el análisis: hay distintas definiciones de “justicia” que no siempre se cumplen a la vez
+- La reincidencia se mide con arrestos, que reflejan también dónde y a quién se vigila
 
-**Pregunta sin responder:** ¿la variable que usamos para entrenar mide lo que creemos que mide?
+**Pregunta abierta:** ¿la variable que usamos para entrenar mide lo que creemos que mide?
 :::
 
 ---
 
 ### Cómo detectarlo
 
-:::tiny
 **Red flags:** "Así lo hemos hecho siempre" / "Usamos el histórico de decisiones, evaluaciones o contrataciones"
 
 **Test simple:** ¿de dónde vienen los datos de entrenamiento? ¿Esas decisiones humanas pasadas fueron auditadas como justas, o simplemente se asumió que lo eran?
-:::
 
 ---
 
@@ -480,23 +457,25 @@ Poco visibles para quien no es técnico:
 
 **Definición:** el modelo usa, durante el entrenamiento, información que **no estará disponible** en el momento real de predecir. Por eso parece perfecto en pruebas y falla en producción.
 
+::: {.content-visible when-format="pdf"}
+\newpage
+:::
+
 ---
 
 ### Caso: Predicción de Fraude
 
-```{=html}
-<pre style="font-size:0.75em; line-height:1.5;">
+```text
 Variables de entrenamiento:
   monto, país, hora, ¿FUE REPORTADO COMO FRAUDE?  ← el error
 
 El modelo "aprende": si fue reportado → es fraude
-Precisión en pruebas: 99% (engañosamente perfecta)
+Desempeño en pruebas: casi perfecto (engañoso)
 
 En producción:
   hay que decidir EN EL MOMENTO de la transacción
   pero "fue reportado" solo se sabe DESPUÉS
-  → el modelo rechaza transacciones legítimas
-</pre>
+  → la variable llega vacía y los fraudes pasan
 ```
 
 ---
@@ -506,78 +485,97 @@ En producción:
 :::smaller
 **Lo que funciona:** usar datos de hace 2-3 meses (uso del producto, contacto con el cliente, comportamiento de pago) para predecir quién se va en los próximos 3 meses.
 
-**Lo que NO funciona:** incluir como variable *"¿ya se retiró?"* — eso es exactamente lo que se quiere predecir.
+**Lo que NO funciona:** incluir el *"motivo de retiro"* que registra el ejecutivo: solo existe cuando el cliente ya se está yendo.
 
-> Si el indicador de desempeño es sospechosamente perfecto (>95-99%), hay que buscar leakage antes de celebrar.
+> Si el desempeño es sospechosamente perfecto, hay que buscar leakage antes de celebrar.
 :::
 
 ---
 
 ### Cómo detectarlo
 
-:::tiny
 **Pregunta clave:** *"¿Toda esta información estaría disponible en el momento exacto en que necesitamos predecir?"*
 
-**Red flags:** precisión sospechosamente alta (>95-99%); el resultado que se predice aparece, de alguna forma, como variable de entrada.
+**Red flags:** desempeño muy superior a lo esperable; el resultado que se predice aparece, de alguna forma, como variable de entrada.
+
+**Cuidado:** una *accuracy* alta no basta. Si 0,5% de las transacciones es fraude, decir siempre “no es fraude” acierta 99,5% y no detecta ninguno.
+
+---
+
+## `r fa("comments", fill = "steelblue")` Mini-caso: ¿qué enemigo ven?
+
+::: smaller
+1. Un *scoring* para microempresas se entrena casi solo con negocios de la capital.
+2. Un modelo de mora incluye las llamadas de cobranza hechas durante el período que predice.
+3. Un modelo para asignar ascensos aprende de las promociones de los últimos 15 años.
+
+**3 minutos en parejas:** identifiquen el enemigo y propongan cómo comprobarlo.
 :::
 
 ---
 
 ## Gobernanza en acción: las 5 preguntas antes de aprobar un proyecto de IA
 
-:::tiny
 1.  ¿Quién está representado en estos datos? ¿Quién falta?
 2.  ¿Estos datos reflejan decisiones justas del pasado, o las repiten?
 3.  ¿Hay información aquí que no tendríamos disponible al momento de decidir?
 4.  ¿Qué tan limpia y confiable es esta data?
 5.  ¿Quién vigila el modelo una vez en producción, y qué pasa si falla?
-:::
 
 ---
 
 ## Cuadro de decisión
 
-:::tiny
+::: tiny
 | Pregunta | Sí | Con riesgo | No |
 |---|---|---|---|
 | ¿Grupos representados? | Adelante | Limitar alcance | No aprobar |
-| ¿Histórico justo? | Adelante | Auditar y limpiar | No aprobar |
-| ¿Sin leakage? | Adelante | Remover variables | No aprobar |
-| ¿Datos limpios y monitoreados? | Adelante | Invertir antes de lanzar | No aprobar |
+| ¿Histórico justo? | Adelante | Auditar y corregir | No aprobar |
+| ¿Sin leakage? | Adelante | Revisar y revalidar | No aprobar |
+| ¿Datos confiables? | Adelante | Invertir antes de lanzar | No aprobar |
+| ¿Monitoreo con responsable? | Adelante | Completar el plan | No aprobar |
 
-**Criterio:** al menos 3 de 4 deben ser "Sí" o "Con riesgo + plan concreto".
+: {tbl-colwidths="[34,18,30,18]"}
+
+**Criterio:** un solo “No” bloquea. Cada “Con riesgo” exige plan, responsable y fecha.
 :::
 
 ---
 
-## Glosario (complemento)
+## Actividad 01: auditoría con el Decision Stack
 
-::: tiny
-| Término | Definición simple |
-|---|---|
-| **Sesgo de representación** | El dataset no incluye a todos los grupos que el modelo afectará |
-| **Sesgo histórico** | El dataset refleja decisiones injustas del pasado y el modelo las repite |
-| **Data Leakage** | Información que solo existe *después* del evento que se quiere predecir, filtrada al entrenamiento |
-:::
+Escenario: modelo de incumplimiento de créditos de **BancoRetail S.A.**
 
----
+1. **Evaluación propia**, sin LLM: diagnostiquen los 7 niveles.
+2. **Evaluación con LLM**, usando el prompt entregado.
+3. **Comparación:** ¿qué vio cada evaluación que la otra no?
+
+**Tiempo total:** 15 minutos.
+
+# Cierre
+
+## Tres ideas para llevarse
+
+1. Se parte por la **decisión**, no por los datos.
+2. Predecir es un insumo: decidir exige **objetivos, alternativas y costos**.
+3. Datos que parecen limpios pueden fallar por **representación, historia o leakage**.
+
+**Próxima clase:** modelos, calidad de datos e interpretación de resultados.
+
 # Referencias
 
-:::tiny
+::: {style="font-size: 55%;"}
 Buolamwini, J., & Gebru, T. (2018). Gender shades: Intersectional accuracy disparities in commercial gender classification. *Proceedings of the 1st Conference on Fairness, Accountability and Transparency*, 77–91. <http://proceedings.mlr.press/v81/buolamwini18a.html>
 
 Angwin, J., Larson, J., Mattu, S., & Kirchner, L. (2016). Machine bias. *ProPublica*. <https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing>
 
 Dastin, J. (2018). Amazon scraps secret AI recruiting tool that showed bias against women. *Reuters*. <https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G>
+
+Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. *Econometrica*, 47(2), 263–291.
+
+NewVantage Partners. (2023). *Data and Analytics Leadership Executive Survey*. <https://prnewswire.com/news-releases/newvantage-partners-a-wavestone-company-releases-2023-data-and-analytics-leadership-executive-survey-301711081.html>
+
+Simon, H. A. (1955). A behavioral model of rational choice. *The Quarterly Journal of Economics*, 69(1), 99–118.
+
+Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, 185(4157), 1124–1131.
 :::
-
-
-
-
-
-
-
-
-
-
-

@@ -5,32 +5,38 @@ format: html
 
 # Recursos adicionales
 
--   Vecillas Martin, D., Berruezo Fernández, C., & Gento Municio, A. M. (2025). Systematic Review of Discrete Event Simulation in Healthcare and Statistics Distributions. Applied Sciences, 15(4), 1861. [Enlace aquí](https://www.mdpi.com/2076-3417/15/4/1861#:~:text=53,CrossRef)
+## Clase 01 — De la decisión al caso de uso de IA
 
--   Heins, J., Schoenfelder, J., Heider, S., Heller, A. R., & Brunner, J. O. (2022). A scalable forecasting framework to predict COVID-19 hospital bed occupancy. INFORMS Journal on Applied Analytics, 52(6), 508-523. [Enlace aquí](https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/deliver/index/docId/92025/file/92025.pdf#:~:text=jens.brunner%40uni,care%20units%20and%20regular%20wards)
+-   Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. *Econometrica*, 47(2), 263–291.
 
--   Harper, P. R., & Shahani, A. K. (2002). Modelling for the planning and management of bed capacities in hospitals. Journal of the Operational research Society, 53(1), 11-18.
+-   Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, 185(4157), 1124–1131.
 
--   Cavalcante, T., Ospina, R., Leiva, V., Cabezas, X., & Martin-Barreiro, C. (2023). Weibull regression and machine learning survival models: Methodology, comparison, and application to biomedical data related to cardiac surgery. Biology, 12(3), 442.
+-   Angwin, J., Larson, J., Mattu, S., & Kirchner, L. (2016). Machine bias. *ProPublica*. [Enlace aquí](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)
 
--   Fenina, S., Jendoubi, S., & Bouchoucha, F. (2023). Failure rate estimation by Weibull distribution in a stochastic environment: application to the hemodialysis machine. Reliability: Theory & Applications, 18(3 (74)), 450-463.
+-   Buolamwini, J., & Gebru, T. (2018). Gender shades: Intersectional accuracy disparities in commercial gender classification. *Proceedings of the 1st Conference on Fairness, Accountability and Transparency*, 77–91. [Enlace aquí](http://proceedings.mlr.press/v81/buolamwini18a.html)
 
--   Nketiah, E. A. (2021). Parameter Estimation of the Weibull Distribution; Comparison of the Least-Squares Method and the Maximum Likelihood Estimation. Int. J. Adv. Eng. Res. Sci, 8, 210-224.
+-   Dastin, J. (2018). Amazon scraps secret AI recruiting tool that showed bias against women. *Reuters*. [Enlace aquí](https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G)
 
+-   NewVantage Partners. (2023). *Data and Analytics Leadership Executive Survey*. [Enlace aquí](https://prnewswire.com/news-releases/newvantage-partners-a-wavestone-company-releases-2023-data-and-analytics-leadership-executive-survey-301711081.html)
 
-## Libros
+-   OpenAI. Morgan Stanley (caso de cliente). [Enlace aquí](https://openai.com/index/morgan-stanley/)
 
-(1)	Wickham, H., & Grolemund, G. (2016). R for data science: import, tidy, transform, visualize, and model data. " O'Reilly Media, Inc.". [Enlace acá](https://r4ds.had.co.nz/)
-(2)	Grolemund, G. (2014). Hands-on programming with R: Write your own functions and simulations. " O'Reilly Media, Inc.". [Enlace acá](https://rstudio-education.github.io/hopr/)
-(3)	Regenstein Jr, J. K. (2018). Reproducible finance with R: Code flows and shiny apps for portfolio analysis. CRC Press. [Enlace acá](http://www.reproduciblefinance.com/)
-(4)	Scheuch, C., Voigt, S., & Weiss, P. (2023). Tidy Finance with R (1st ed.). Chapman and Hall/CRC. https://doi.org/10.1201/b23237. [Enlace acá](https://www.tidy-finance.org/)
-(5)	Xie, Y., Allaire, J. J., & Grolemund, G. (2018). R markdown: The definitive guide. CRC Press. [Enlace acá](https://bookdown.org/yihui/rmarkdown/)
-(6) Bryan, J., & Hester, J. (n.d.). Happy Git and GitHub for the useR. [Enlace acá](https://happygitwithr.com)
+-   Bloomberg. (2017). JPMorgan software does in seconds what took lawyers 360,000 hours. [Enlace aquí](https://www.bloomberg.com/news/articles/2017-02-28/jpmorgan-marshals-an-army-of-developers-to-automate-high-finance)
 
-##
+-   Fast Company. Would you return to a job that tried to replace you with AI? [Enlace aquí](https://fastcompany.com/91648597/would-you-return-to-a-job-that-tried-to-replace-you-with-ai)
 
-- Utilización de Renv: [Enlace acá](https://docs.posit.co/ide/user/ide/guide/environments/r/renv.html)
+## Clase 02 — Usar y gobernar la IA
 
-## Cheatsheets
+-   Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & Polosukhin, I. (2017). Attention is all you need. *Advances in Neural Information Processing Systems*, 30. [Enlace aquí](https://arxiv.org/pdf/1706.03762)
 
-- https://posit.co/resources/cheatsheets/
+-   American Bar Association. (2024). BC Tribunal confirms companies remain liable for information provided by AI chatbot. [Enlace aquí](https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/)
+
+-   OWASP. (2025). *Top 10 for Large Language Model Applications*. [Enlace aquí](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+
+## Normativa de datos personales
+
+-   Biblioteca del Congreso Nacional de Chile. (1999). Ley 19.628 sobre protección de la vida privada. [Enlace aquí](https://www.bcn.cl/leychile/navegar?idNorma=141599)
+
+-   DOE Actualidad Jurídica. (2026). Ley 21.855 posterga vigencia de nueva ley de datos personales. [Enlace aquí](https://actualidadjuridica.doe.cl/ley-21-855-posterga-vigencia-de-nueva-ley-de-datos-personales/)
+
+-   European Parliament. (2016). General Data Protection Regulation (GDPR). [Enlace aquí](https://gdpr-info.eu)

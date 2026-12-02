@@ -20,3 +20,5 @@ clases/*.utf8.md
 clases/*.tex
 clases/*.aux
 clases/*.log
+
+clases/figuras/build/

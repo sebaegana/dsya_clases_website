@@ -3,13 +3,22 @@ title: "Clases"
 listing:
   - id: clases-actuales
     contents:
-      - "202606_diapo01_introduccion-y-contexto.qmd"
-      - "202606_diapo02_calidad-gobernanza-sesgos-ia.qmd"
+      - "202611_diapo01_decision-a-caso-de-uso-ia.qmd"
+      - "202611_diapo02_usar-y-gobernar-ia.qmd"
+    template: "_listado-clases.ejs.md"
+    sort: "listing_title"
+    fields: [listing_title, pdf]
+  - id: actividades
+    contents:
+      - "202611_actividad01_auditoria-decision-stack.qmd"
+      - "202611_actividad02_llm-contrato.qmd"
     template: "_listado-clases.ejs.md"
     sort: "listing_title"
     fields: [listing_title, pdf]
   - id: material-anterior
     contents:
+      - "202606_diapo01_introduccion-y-contexto.qmd"
+      - "202606_diapo02_calidad-gobernanza-sesgos-ia.qmd"
       - "diapo_01.qmd"
       - "diapo_02.qmd"
     template: "_listado-clases.ejs.md"
@@ -20,6 +29,13 @@ listing:
 # Clases del curso
 
 ::: {#clases-actuales}
+:::
+
+Láminas para imprimir (una por página): [Clase 01](202611_diapo01_decision-a-caso-de-uso-ia_laminas.pdf) · [Clase 02](202611_diapo02_usar-y-gobernar-ia_laminas.pdf)
+
+# Actividades
+
+::: {#actividades}
 :::
 
 # Material anterior
