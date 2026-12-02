@@ -22,3 +22,6 @@ clases/*.aux
 clases/*.log
 
 clases/figuras/build/
+
+# Evaluaciones y notas del docente con respuestas: no publicar (repositorio publico)
+evaluaciones/202611_*

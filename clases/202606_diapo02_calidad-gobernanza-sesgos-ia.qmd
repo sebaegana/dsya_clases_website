@@ -30,7 +30,7 @@ library(knitr)
 
 # Enlaces
 
--   `r fa("message", fill = "steelblue")` sebastian.egana\@udd.cl
+-   `r fa("message", fill = "steelblue")` segana\@fen.uchile.cl
 -   `r fa("computer", fill = "steelblue")` <https://segana.netlify.app>
 -   `r fa("linkedin", fill = "steelblue")` <https://www.linkedin.com/in/sebastian-egana-santibanez/>
 -   `r fa("github", fill = "steelblue")` <https://github.com/sebaegana>
