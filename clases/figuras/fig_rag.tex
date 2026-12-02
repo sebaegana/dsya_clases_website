@@ -1,0 +1,19 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\begin{tikzpicture}
+  \node[gris, minimum width=3.2cm, minimum height=2cm] (preg) at (0,0) {\textbf{Pregunta}\\[-1pt]\small del usuario};
+  \node[caja, minimum width=3.6cm, minimum height=2cm] (busq) at (4.6,0) {\textbf{Búsqueda}\\[-1pt]\small en documentos\\\small autorizados};
+  \node[fuerte, minimum width=3.6cm, minimum height=2cm] (llm) at (9.2,0) {\textbf{LLM}\\[-1pt]\small pregunta +\\\small fragmentos};
+  \node[verde, minimum width=3.2cm, minimum height=2cm] (resp) at (13.6,0) {\textbf{Respuesta}\\[-1pt]\small con referencia\\\small a la fuente};
+  \draw[flecha] (preg) -- (busq);
+  \draw[flecha] (busq) -- (llm);
+  \draw[flecha] (llm) -- (resp);
+
+  \node[rojo, minimum width=3.6cm] (e1) at (4.6,-3.2) {\small Puede recuperar el\\\small documento equivocado};
+  \node[rojo, minimum width=3.6cm] (e2) at (9.2,-3.2) {\small Puede interpretarlo\\\small mal};
+  \draw[flecharoja] (e1) -- (busq);
+  \draw[flecharoja] (e2) -- (llm);
+  \node[color=rojo, font=\bfseries\large] at (0.5,-3.2) {Dónde falla:};
+\end{tikzpicture}
+\end{document}

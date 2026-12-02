@@ -1,0 +1,22 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\begin{tikzpicture}[x=1.45cm,y=0.78cm]
+  % zona de overfitting
+  \fill[rojo!8] (5.6,0) rectangle (10,5.3);
+  % ejes
+  \draw[flecha, line width=1.2pt] (0,0) -- (10.3,0) node[below left, font=\small, color=gris] {complejidad del modelo};
+  \draw[flecha, line width=1.2pt] (0,0) -- (0,5.6) node[left, font=\small, color=gris, rotate=90, anchor=south east] {error};
+  % curvas
+  \draw[very thick, color=azul] plot[smooth] coordinates {(0.3,4.3) (1.5,3.0) (3,1.8) (4.5,1.0) (6,0.55) (8,0.28) (9.7,0.15)};
+  \draw[very thick, color=rojo] plot[smooth] coordinates {(0.3,4.5) (1.5,3.3) (3,2.3) (4.5,1.85) (5.6,1.8) (7,2.4) (8.5,3.5) (9.7,4.7)};
+  % optimo
+  \draw[dashed, thick, color=gris] (5.1,0) -- (5.1,5.3);
+  \node[font=\small\bfseries, color=gris] at (5.1,5.6) {punto óptimo};
+  % etiquetas
+  \node[font=\small\bfseries, color=azul, anchor=west] at (6.6,0.95) {datos de entrenamiento};
+  \node[font=\small\bfseries, color=rojo, anchor=east] at (8.1,4.0) {datos nuevos};
+  \node[font=\small\bfseries, color=rojo, align=center] at (7.8,5.0) {OVERFITTING};
+  \node[font=\small\bfseries, color=gris, align=center] at (2.2,5.0) {subajuste};
+\end{tikzpicture}
+\end{document}

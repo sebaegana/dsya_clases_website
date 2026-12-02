@@ -1,0 +1,30 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\begin{tikzpicture}
+  \node[gris, minimum width=3cm] (img) at (0,2.2) {Imagen o foto};
+  \node[gris, minimum width=3cm] (pdf) at (0,0.6) {PDF escaneado};
+  \node[gris, minimum width=3cm] (aud) at (0,-1.0) {Audio};
+  \node[gris, minimum width=3cm] (txt) at (0,-2.6) {Texto};
+
+  \node[caja, minimum width=4.4cm] (vis) at (5.2,2.2) {\textbf{Visión computacional}\\[-1pt]\small objetos, documentos, rostros};
+  \node[caja, minimum width=4.4cm] (ocr) at (5.2,0.6) {\textbf{OCR}\\[-1pt]\small extrae texto de imágenes};
+  \node[caja, minimum width=4.4cm] (voz) at (5.2,-1.0) {\textbf{Voz}\\[-1pt]\small audio $\leftrightarrow$ texto};
+
+  \node[fuerte, minimum width=2.6cm, minimum height=2.4cm] (llm) at (9.9,0.1) {\Large\textbf{LLM}\\[-1pt]\small interpreta y\\\small genera lenguaje};
+  \node[verde, minimum width=2.6cm] (out) at (13.9,0.1) {Respuesta en\\ lenguaje natural};
+
+  \draw[flecha] (img) -- (vis);
+  \draw[flecha] (pdf) -- (ocr);
+  \draw[flecha] (aud) -- (voz);
+  \draw[flecha] (vis.east) -| ([xshift=-0.8cm]llm.north);
+  \draw[flecha] (ocr.east) -- (ocr.east -| llm.west);
+  \draw[flecha] (voz.east) -- (voz.east -| llm.west);
+  \draw[flecha] (txt.east) -- (txt.east -| llm.south) -- (llm.south);
+  \draw[flecha] (llm) -- (out);
+
+  \node[draw=azul, dashed, thick, rounded corners=3pt, fill=azul!5, minimum width=15cm, minimum height=0.9cm] (orq) at (7.0,4.6) {\textbf{Orquestación:} decide qué componentes usar y en qué orden};
+  \draw[dashed, color=azul, thick, -{Stealth[length=2.5mm]}] (orq.south -| vis) -- (vis.north);
+  \draw[dashed, color=azul, thick, -{Stealth[length=2.5mm]}] ([xshift=0.5cm]orq.south -| llm) -- ([xshift=0.5cm]llm.north);
+\end{tikzpicture}
+\end{document}

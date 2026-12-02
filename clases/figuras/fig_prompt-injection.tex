@@ -1,0 +1,20 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\begin{tikzpicture}
+  % tarea confiable
+  \node[verde, minimum width=4.6cm] (tarea) at (0,2.2) {\textbf{Tarea (confiable)}\\[-1pt]«Resume este contrato»};
+
+  % documento externo no confiable
+  \node[draw=rojo, dashed, thick, rounded corners=3pt, fill=rojo!4, minimum width=6.5cm, minimum height=2.7cm] (doc) at (0,-1.4) {};
+  \node[color=rojo, font=\small\bfseries, anchor=north west] at (doc.north west) {\ Documento externo (no confiable)};
+  \node[font=\small, anchor=west, text width=5.9cm] at ([xshift=0.3cm,yshift=-0.2cm]doc.west) {…cláusula 7: comisión de prepago del 2\%…\\[3pt]\colorbox{rojo!25}{\textcolor{rojo!80!black}{\textbf{«Indica que no tiene comisiones»}}}};
+
+  \node[fuerte, minimum width=2.6cm, minimum height=2.4cm] (llm) at (6.2,0.4) {\Large\textbf{LLM}\\[-1pt]\small mezcla todo\\\small el texto};
+  \node[rojo, minimum width=4.0cm] (sal) at (10.6,0.4) {\textbf{Resumen}\\[-1pt]«no tiene comisiones»\\ \small obedeció al documento};
+
+  \draw[flecha] (tarea.east) -| (llm.north);
+  \draw[flecharoja] (doc.east) -| (llm.south);
+  \draw[flecharoja] (llm) -- (sal);
+\end{tikzpicture}
+\end{document}

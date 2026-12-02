@@ -1,0 +1,22 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\begin{tikzpicture}
+  \node[gris, minimum width=2.4cm] (datos) at (0,0) {Datos};
+  \node[gris, minimum width=2.4cm] (modelo) at (3.4,0) {Modelo};
+  \node[caja, minimum width=3.6cm] (pred) at (7.4,0) {\textbf{Predicción}\\[-1pt]{\small p. ej. 12\% de mora}};
+  \node[fuerte, minimum width=4.6cm, minimum height=1.7cm] (dec) at (12.9,0) {\Large\textbf{Decisión}\\[-1pt]{\small qué hacer}};
+  \draw[flecha] (datos) -- (modelo);
+  \draw[flecha] (modelo) -- (pred);
+  \draw[flecha] (pred) -- node[above, font=\small, color=gris] {insumo} (dec);
+
+  \node[verde, minimum width=3.0cm] (obj) at (11.2,2.5) {Objetivo};
+  \node[verde, minimum width=3.0cm] (alt) at (14.6,2.5) {Alternativas};
+  \node[rojo, minimum width=3.0cm] (cos) at (11.2,-2.5) {Costos del error};
+  \node[verde, minimum width=3.0cm] (med) at (14.6,-2.5) {Medición};
+  \draw[flecha] (obj.south) -- (obj.south |- dec.north);
+  \draw[flecha] (alt.south) -- (alt.south |- dec.north);
+  \draw[flecha] (cos.north) -- (cos.north |- dec.south);
+  \draw[flecha] (med.north) -- (med.north |- dec.south);
+\end{tikzpicture}
+\end{document}

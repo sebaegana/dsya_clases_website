@@ -1,0 +1,24 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\begin{tikzpicture}
+  % eje del tiempo
+  \draw[flecha, line width=1.4pt] (0,0) -- (15.5,0) node[above left, font=\small, color=gris] {tiempo};
+  % momento de la prediccion
+  \draw[dashed, very thick, color=azul] (7,-0.6) -- (7,3.7);
+  \node[font=\bfseries, color=azul, align=center, anchor=south] at (7,3.8) {Momento de la predicción\\[-1pt]{\small\mdseries (ocurre la transacción)}};
+
+  % antes
+  \node[verde, minimum width=5.8cm, align=center] (antes) at (3.3,1.6) {\textbf{Disponible al predecir}\\[1pt]monto \quad país \quad hora};
+  \node[font=\small, color=verde!60!black] at (3.3,-0.5) {antes};
+  % despues
+  \node[rojo, minimum width=6.2cm, align=center] (desp) at (11.4,1.6) {\textbf{Se sabe después}\\[1pt]el cliente reporta el fraude:\\«¿fue reportado como fraude?»};
+  \node[font=\small, color=rojo] at (9.4,-0.5) {días después};
+
+  % consecuencias
+  \node[gris, minimum width=6.8cm, align=center] (ent) at (3.9,-2.3) {\textbf{Entrenamiento}\\[1pt]usa «fue reportado»\\desempeño casi perfecto};
+  \node[rojo, minimum width=6.8cm, align=center] (prod) at (11.4,-2.3) {\textbf{Producción}\\[1pt]esa variable aún no existe\\llega vacía y los fraudes pasan};
+  \draw[flecharoja] (desp.south west) -- (ent.north east);
+  \draw[flecharoja, dashed] (desp.south) -- (prod.north);
+\end{tikzpicture}
+\end{document}

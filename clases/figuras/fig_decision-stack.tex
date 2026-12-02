@@ -1,0 +1,22 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\begin{tikzpicture}
+  % filas: numero, nombre, pregunta, estilo
+  \newcommand{\fila}[4]{%
+    \node[#4, minimum width=3.3cm, anchor=west] (n#1) at (0,-#1*1.05) {\textbf{#1. #2}};
+    \node[draw=gris!50, fill=white, rounded corners=3pt, minimum height=1cm, minimum width=10.4cm, anchor=west, align=left, inner sep=6pt] at (3.5,-#1*1.05) {#3};
+  }
+  \fila{1}{Decision}{¿Qué decisión específica vamos a mejorar?}{fuerte}
+  \fila{2}{Objective}{¿Qué significa «mejor»? Retorno, riesgo, conversión}{fuerte}
+  \fila{3}{Alternatives}{¿Qué políticas, reglas, modelos o precios comparamos?}{fuerte}
+  \fila{4}{Uncertainty}{¿Qué no sabemos y cómo lo cuantificamos?}{fuerte}
+  \fila{5}{Models}{¿Qué herramientas reducen esa incertidumbre?}{gris}
+  \fila{6}{Data}{¿Qué datos necesitamos? ¿Están disponibles y vigentes?}{gris}
+  \fila{7}{Action}{¿Cómo se implementa, se prueba y se monitorea?}{verde}
+  % flecha lateral: se parte arriba
+  \draw[flecha, line width=1.4pt] (-0.5,-0.7) -- (-0.5,-7.6);
+  \node[rotate=90, font=\small\bfseries, color=gris] at (-0.95,-4.15) {se parte por la decisión};
+  \node[font=\small, color=azul, anchor=west] at (14,-2.5) {};
+\end{tikzpicture}
+\end{document}
