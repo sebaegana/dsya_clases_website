@@ -4,28 +4,28 @@
     "href": "recursos.html",
     "title": "Recursos",
     "section": "",
-    "text": "Vecillas Martin, D., Berruezo Fernández, C., & Gento Municio, A. M. (2025). Systematic Review of Discrete Event Simulation in Healthcare and Statistics Distributions. Applied Sciences, 15(4), 1861. Enlace aquí\nHeins, J., Schoenfelder, J., Heider, S., Heller, A. R., & Brunner, J. O. (2022). A scalable forecasting framework to predict COVID-19 hospital bed occupancy. INFORMS Journal on Applied Analytics, 52(6), 508-523. Enlace aquí\nHarper, P. R., & Shahani, A. K. (2002). Modelling for the planning and management of bed capacities in hospitals. Journal of the Operational research Society, 53(1), 11-18.\nCavalcante, T., Ospina, R., Leiva, V., Cabezas, X., & Martin-Barreiro, C. (2023). Weibull regression and machine learning survival models: Methodology, comparison, and application to biomedical data related to cardiac surgery. Biology, 12(3), 442.\nFenina, S., Jendoubi, S., & Bouchoucha, F. (2023). Failure rate estimation by Weibull distribution in a stochastic environment: application to the hemodialysis machine. Reliability: Theory & Applications, 18(3 (74)), 450-463.\nNketiah, E. A. (2021). Parameter Estimation of the Weibull Distribution; Comparison of the Least-Squares Method and the Maximum Likelihood Estimation. Int. J. Adv. Eng. Res. Sci, 8, 210-224.\n\n\n\n\nWickham, H., & Grolemund, G. (2016). R for data science: import, tidy, transform, visualize, and model data. ” O’Reilly Media, Inc.”. Enlace acá\nGrolemund, G. (2014). Hands-on programming with R: Write your own functions and simulations. ” O’Reilly Media, Inc.”. Enlace acá\nRegenstein Jr, J. K. (2018). Reproducible finance with R: Code flows and shiny apps for portfolio analysis. CRC Press. Enlace acá\nScheuch, C., Voigt, S., & Weiss, P. (2023). Tidy Finance with R (1st ed.). Chapman and Hall/CRC. https://doi.org/10.1201/b23237. Enlace acá\nXie, Y., Allaire, J. J., & Grolemund, G. (2018). R markdown: The definitive guide. CRC Press. Enlace acá\nBryan, J., & Hester, J. (n.d.). Happy Git and GitHub for the useR. Enlace acá\n\n\n\n\n\nUtilización de Renv: Enlace acá\n\n\n\n\n\nhttps://posit.co/resources/cheatsheets/"
+    "text": "Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. Econometrica, 47(2), 263–291.\nTversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124–1131.\nAngwin, J., Larson, J., Mattu, S., & Kirchner, L. (2016). Machine bias. ProPublica. Enlace aquí\nBuolamwini, J., & Gebru, T. (2018). Gender shades: Intersectional accuracy disparities in commercial gender classification. Proceedings of the 1st Conference on Fairness, Accountability and Transparency, 77–91. Enlace aquí\nDastin, J. (2018). Amazon scraps secret AI recruiting tool that showed bias against women. Reuters. Enlace aquí\nNewVantage Partners. (2023). Data and Analytics Leadership Executive Survey. Enlace aquí\nOpenAI. Morgan Stanley (caso de cliente). Enlace aquí\nBloomberg. (2017). JPMorgan software does in seconds what took lawyers 360,000 hours. Enlace aquí\nFast Company. Would you return to a job that tried to replace you with AI? Enlace aquí\n\n\n\n\n\nVaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30. Enlace aquí\nAmerican Bar Association. (2024). BC Tribunal confirms companies remain liable for information provided by AI chatbot. Enlace aquí\nOWASP. (2025). Top 10 for Large Language Model Applications. Enlace aquí\n\n\n\n\n\nBiblioteca del Congreso Nacional de Chile. (1999). Ley 19.628 sobre protección de la vida privada. Enlace aquí\nDOE Actualidad Jurídica. (2026). Ley 21.855 posterga vigencia de nueva ley de datos personales. Enlace aquí\nEuropean Parliament. (2016). General Data Protection Regulation (GDPR). Enlace aquí"
   },
   {
-    "objectID": "recursos.html#libros",
-    "href": "recursos.html#libros",
+    "objectID": "recursos.html#clase-01-de-la-decisión-al-caso-de-uso-de-ia",
+    "href": "recursos.html#clase-01-de-la-decisión-al-caso-de-uso-de-ia",
     "title": "Recursos",
     "section": "",
-    "text": "Wickham, H., & Grolemund, G. (2016). R for data science: import, tidy, transform, visualize, and model data. ” O’Reilly Media, Inc.”. Enlace acá\nGrolemund, G. (2014). Hands-on programming with R: Write your own functions and simulations. ” O’Reilly Media, Inc.”. Enlace acá\nRegenstein Jr, J. K. (2018). Reproducible finance with R: Code flows and shiny apps for portfolio analysis. CRC Press. Enlace acá\nScheuch, C., Voigt, S., & Weiss, P. (2023). Tidy Finance with R (1st ed.). Chapman and Hall/CRC. https://doi.org/10.1201/b23237. Enlace acá\nXie, Y., Allaire, J. J., & Grolemund, G. (2018). R markdown: The definitive guide. CRC Press. Enlace acá\nBryan, J., & Hester, J. (n.d.). Happy Git and GitHub for the useR. Enlace acá"
+    "text": "Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. Econometrica, 47(2), 263–291.\nTversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124–1131.\nAngwin, J., Larson, J., Mattu, S., & Kirchner, L. (2016). Machine bias. ProPublica. Enlace aquí\nBuolamwini, J., & Gebru, T. (2018). Gender shades: Intersectional accuracy disparities in commercial gender classification. Proceedings of the 1st Conference on Fairness, Accountability and Transparency, 77–91. Enlace aquí\nDastin, J. (2018). Amazon scraps secret AI recruiting tool that showed bias against women. Reuters. Enlace aquí\nNewVantage Partners. (2023). Data and Analytics Leadership Executive Survey. Enlace aquí\nOpenAI. Morgan Stanley (caso de cliente). Enlace aquí\nBloomberg. (2017). JPMorgan software does in seconds what took lawyers 360,000 hours. Enlace aquí\nFast Company. Would you return to a job that tried to replace you with AI? Enlace aquí"
   },
   {
-    "objectID": "recursos.html#section",
-    "href": "recursos.html#section",
+    "objectID": "recursos.html#clase-02-usar-y-gobernar-la-ia",
+    "href": "recursos.html#clase-02-usar-y-gobernar-la-ia",
     "title": "Recursos",
     "section": "",
-    "text": "Utilización de Renv: Enlace acá"
+    "text": "Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30. Enlace aquí\nAmerican Bar Association. (2024). BC Tribunal confirms companies remain liable for information provided by AI chatbot. Enlace aquí\nOWASP. (2025). Top 10 for Large Language Model Applications. Enlace aquí"
   },
   {
-    "objectID": "recursos.html#cheatsheets",
-    "href": "recursos.html#cheatsheets",
+    "objectID": "recursos.html#normativa-de-datos-personales",
+    "href": "recursos.html#normativa-de-datos-personales",
     "title": "Recursos",
     "section": "",
-    "text": "https://posit.co/resources/cheatsheets/"
+    "text": "Biblioteca del Congreso Nacional de Chile. (1999). Ley 19.628 sobre protección de la vida privada. Enlace aquí\nDOE Actualidad Jurídica. (2026). Ley 21.855 posterga vigencia de nueva ley de datos personales. Enlace aquí\nEuropean Parliament. (2016). General Data Protection Regulation (GDPR). Enlace aquí"
   },
   {
     "objectID": "contacto.html",
@@ -168,6 +168,209 @@
     "text": "🧭 Cierre\n\nLa Inteligencia Artificial no reemplaza el juicio humano, lo potencia.\n\n\nEntender sus principios, límites y sesgos es clave para liderar con responsabilidad."
   },
   {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#objetivos-de-la-sesión",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#objetivos-de-la-sesión",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Objetivos de la sesión",
+    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\nExplicar qué componentes hay detrás de una solución de IA.\nUsar un LLM sobre un documento y verificar sus respuestas.\nReconocer cómo fallan los modelos generativos y predictivos.\nDefinir controles mínimos de gobernanza y cumplimiento."
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#estructura-de-la-sesión",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#estructura-de-la-sesión",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Estructura de la Sesión",
+    "text": "Estructura de la Sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\n1\n25 min\nEl ecosistema de la IA\n\n\n2\n30 min\nPráctica guiada (Actividad 02)\n\n\n3\n30 min\nDónde falla la IA\n\n\n4\n20 min\nGobernanza y regulación\n\n\nCierre\n15 min\nChecklist y reflexión"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#puente-desde-la-clase-01",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#puente-desde-la-clase-01",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Puente desde la Clase 01",
+    "text": "Puente desde la Clase 01\nEn la clase anterior partimos por la decisión y analizamos experiencias con el Decision Stack.\nHoy: ¿cómo funciona una solución de IA, dónde se equivoca y quién responde?"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#la-ia-no-es-un-modelo-es-un-ecosistema",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#la-ia-no-es-un-modelo-es-un-ecosistema",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "La IA no es un modelo: es un ecosistema",
+    "text": "La IA no es un modelo: es un ecosistema\n\n\nLos modelos multimodales pueden cubrir varias de estas funciones."
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#qué-hace-un-llm",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#qué-hace-un-llm",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Qué hace un LLM",
+    "text": "Qué hace un LLM\n\n\nGenera texto prediciendo la continuación más probable a partir de lo aprendido y del contexto que recibe.\nNo consulta por sí solo los sistemas del banco.\nPuede escribir con la misma seguridad algo correcto y algo falso.\n\nConsecuencia: la calidad depende del contexto que se le entrega y de la verificación posterior."
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#rag-responder-con-documentos-propios",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#rag-responder-con-documentos-propios",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "RAG: responder con documentos propios",
+    "text": "RAG: responder con documentos propios\n\n\nReduce los errores, pero no los elimina."
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#agentes-cuando-la-ia-actúa",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#agentes-cuando-la-ia-actúa",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Agentes: cuando la IA actúa",
+    "text": "Agentes: cuando la IA actúa\n\n\n\n\n\n\n\n\n\n\nAsistente\nAgente\n\n\n\n\nQué hace\nResponde\nEjecuta varios pasos con herramientas\n\n\nEjemplo\nResume una solicitud\nReúne antecedentes y prepara la propuesta\n\n\nSi falla\nUna respuesta errónea\nUna acción errónea\n\n\nControl\nRevisión de la respuesta\nPermisos mínimos, registro y aprobación humana"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#ejemplo-de-qué-trata-este-contrato",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#ejemplo-de-qué-trata-este-contrato",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Ejemplo: “¿de qué trata este contrato?”",
+    "text": "Ejemplo: “¿de qué trata este contrato?”\n\n\n\n\n\n\n\n\n\n\nEtapa\nComponente\nFunción\nQué puede fallar\n\n\n\n\n1\nVisión\nDetecta que es un documento\nImagen ilegible\n\n\n2\nOCR\nExtrae el texto\nCifras mal leídas\n\n\n3\nLLM\nInterpreta y resume\nOmite o inventa cláusulas\n\n\n4\nPersona\nVerifica antes de usar\nConfiar sin revisar"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#cuándo-no-usar-ia-generativa",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#cuándo-no-usar-ia-generativa",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Cuándo no usar IA generativa",
+    "text": "Cuándo no usar IA generativa\n\n\nUna regla simple resuelve el problema.\nSe necesita un resultado exacto y reproducible (cálculo de intereses, saldos).\nEl error es grave y nadie puede revisarlo a tiempo.\nLos datos no pueden salir a la herramienta disponible.\nNo hay forma de medir si funciona."
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#pregunta",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#pregunta",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": " Pregunta",
+    "text": "Pregunta\n¿Qué proceso de su área podría beneficiarse de alguno de estos componentes, y cuál no debería automatizarse?"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#actividad-02-un-llm-frente-a-un-contrato",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#actividad-02-un-llm-frente-a-un-contrato",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Actividad 02: un LLM frente a un contrato",
+    "text": "Actividad 02: un LLM frente a un contrato\n\nDocumento ficticio de un crédito de consumo. Usen el LLM que prefieran.\n\n\n\n\n\n\n\n\nRonda\nQué hacer\nMin\n\n\n\n\n1\nPedir un resumen con una instrucción simple\n5\n\n\n2\nRepetir con un prompt estructurado\n10\n\n\n3\nVerificar cada afirmación contra el documento\n10\n\n\nDebrief\nCompartir errores y aciertos\n5\n\n\n\nRegla: no peguen datos reales de clientes ni de su organización."
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#anatomía-de-un-buen-prompt",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#anatomía-de-un-buen-prompt",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Anatomía de un buen prompt",
+    "text": "Anatomía de un buen prompt\n\n\nRol y objetivo: quién responde y para qué\nContexto: el documento, delimitado claramente\nTarea: qué extraer o comparar\nRestricciones: usar solo el documento; decir “no se indica”\nFormato: tabla, con la cita textual que respalda cada dato"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#debrief",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#debrief",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Debrief",
+    "text": "Debrief\n\n\n¿Qué cambió entre el prompt simple y el estructurado?\n¿Alguna respuesta inventó u omitió información?\n¿Las citas existían tal cual en el documento?\n¿El modelo obedeció algo que venía dentro del documento?\n¿Cuánto tiempo tomó verificar? ¿Sigue valiendo la pena?\n¿Qué decisión apoya el resumen y quién responde si está mal?"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#alucinaciones",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#alucinaciones",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Alucinaciones",
+    "text": "Alucinaciones\nContenido falso o sin respaldo, presentado de forma convincente.\n\nCómo reducir el riesgo:\n\nEntregar la fuente y exigir citas\nPermitir la respuesta “no se indica”\nProbar con preguntas de respuesta conocida\nRevisión humana según la gravedad del error"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#caso-el-chatbot-de-air-canada-2024",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#caso-el-chatbot-de-air-canada-2024",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Caso: el chatbot de Air Canada (2024)",
+    "text": "Caso: el chatbot de Air Canada (2024)\n\n\nUn chatbot informó a un cliente que podía pedir después del viaje una tarifa por duelo\nLa política de la aerolínea no lo permitía\nLa aerolínea argumentó que no debía responder por lo que dijo el chatbot\nUn tribunal civil de Columbia Británica rechazó el argumento y ordenó compensar al cliente\n\nLección: la organización responde por lo que su asistente comunica."
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#prompt-injection",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#prompt-injection",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Prompt injection",
+    "text": "Prompt injection\nInstrucciones escondidas en un texto que desvían al modelo de su tarea.\n\n\nOrigen: un usuario o un documento, correo o página web (primer riesgo en el listado OWASP para LLM).\nControles: contenido externo no confiable, permisos limitados y aprobación humana en acciones sensibles."
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#modelos-predictivos-probabilidades",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#modelos-predictivos-probabilidades",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Modelos predictivos: probabilidades",
+    "text": "Modelos predictivos: probabilidades\n\nUn modelo no entrega certezas. Un 80% de probabilidad de fuga no significa “este cliente se irá”.\nLa confiabilidad depende de:\n\nCalidad de los datos de entrada\nValidación con datos que el modelo no vio\nEstabilidad en el tiempo"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#qué-métrica-mirar",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#qué-métrica-mirar",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "¿Qué métrica mirar?",
+    "text": "¿Qué métrica mirar?\n\n\n\n\n\n\n\n\n\nMétrica\nQué responde\nCuándo importa más\n\n\n\n\nPrecisión\nDe los que predijo positivos, ¿cuántos lo eran?\nFalso positivo costoso\n\n\nRecall\nDe los positivos reales, ¿cuántos detectó?\nPerder un caso es costoso\n\n\nAUC-ROC\n¿Qué tan bien ordena los casos según riesgo?\nComparar modelos\n\n\nAccuracy\n¿Qué proporción total acertó?\nEngaña con clases desbalanceadas"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#accuracy-engaña-un-modelo-que-nunca-detecta-fraude",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#accuracy-engaña-un-modelo-que-nunca-detecta-fraude",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Accuracy engaña: un modelo que nunca detecta fraude",
+    "text": "Accuracy engaña: un modelo que nunca detecta fraude\n\nDe 100.000 transacciones, 500 (0,5%) son fraude. Un modelo que siempre responde “no es fraude”:"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#overfitting-aprender-de-memoria",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#overfitting-aprender-de-memoria",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Overfitting: aprender de memoria",
+    "text": "Overfitting: aprender de memoria\n\nEl modelo memorizó el pasado, pero no aprendió a generalizar.\n\n\n\nSíntoma: muy alto en entrenamiento (ej.: 98%) y mediocre en producción (ej.: 71%). Analogía: memorizar las respuestas del ensayo y reprobar el examen real."
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#mini-caso",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#mini-caso",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": " Mini-caso",
+    "text": "Mini-caso\n\nUn asistente responde consultas sobre comisiones. En pruebas contestó bien 95 de 100 preguntas.\n\n¿Lo lanzarían?\n¿Qué necesitan saber sobre las 5 que fallaron?\n¿Quién responde si informa una comisión equivocada?"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#calidad-de-datos-4-dimensiones",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#calidad-de-datos-4-dimensiones",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Calidad de datos: 4 dimensiones",
+    "text": "Calidad de datos: 4 dimensiones\n\n\n\n\n\n\n\n\n\nDimensión\nPregunta\nEjemplo en banca\n\n\n\n\nCompletitud\n¿Faltan valores?\nClientes sin correo o fecha de nacimiento\n\n\nExactitud\n¿Coincide con la realidad?\nIngreso declarado distinto al real\n\n\nConsistencia\n¿Coinciden los sistemas?\nFecha de nacimiento distinta en core y CRM\n\n\nActualización\n¿Sigue vigente?\nTeléfono de contacto obsoleto\n\n\n\n\nEn IA generativa aplica también a los documentos: una política desactualizada produce respuestas desactualizadas."
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#quién-hace-qué",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#quién-hace-qué",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Quién hace qué",
+    "text": "Quién hace qué\n\n\n\n\n\n\n\n\nRol\nResponsabilidad\n\n\n\n\nPropietario del dato\nDefine qué significa cada campo y quién puede usarlo\n\n\nCustodio\nAsegura almacenamiento, acceso y seguridad\n\n\nDueño de la solución de IA\nResponde por su desempeño y decide cuándo detenerla\n\n\nUsuario\nVerifica y reporta errores\n\n\n\n\nSin responsable claro, nadie corrige y el problema escala."
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#controles-mínimos",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#controles-mínimos",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Controles mínimos",
+    "text": "Controles mínimos\n\n\nCatálogo y linaje: qué datos y documentos existen y de dónde vienen\nControl de acceso: la IA no debe mostrar lo que el usuario no puede ver\nRegistro: qué se preguntó, qué se respondió y qué se hizo\nEvaluación y monitoreo: pruebas antes y después del lanzamiento\nHerramientas autorizadas: qué información puede enviarse a cada una"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#datos-personales-y-cumplimiento",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#datos-personales-y-cumplimiento",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Datos personales y cumplimiento",
+    "text": "Datos personales y cumplimiento\n\n\n\n\n\n\n\n\n\nMarco\nAlcance\nRelevancia\n\n\n\n\nLey 19.628\nChile\nRégimen vigente hasta que rija la reforma\n\n\nLey 21.719\nChile\nRige desde el 15 de octubre de 2027: nueva agencia, más derechos y sanciones\n\n\nGDPR\nUnión Europea\nPuede aplicar al ofrecer servicios a personas en la UE\n\n\nLGPD\nBrasil\nOperaciones o clientes en Brasil\n\n\n\n\n\nLa fecha de la Ley 21.719 fue postergada por la Ley 21.855 (2026). Prepararse es una tarea de hoy.\n\nUn modelo puede cumplir sus métricas y aun así ser ilegal si discrimina."
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#pregunta-1",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#pregunta-1",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": " Pregunta",
+    "text": "Pregunta\n¿Quién decide en su organización que una solución de IA puede pasar a producción: el equipo técnico, el área legal, el directorio?"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#checklist-para-líderes",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#checklist-para-líderes",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Checklist para líderes",
+    "text": "Checklist para líderes\n\n\n¿Qué decisión o tarea mejora y con qué métrica?\n¿Se probó con casos que no se usaron para construirla?\n¿Se midió el error por segmento y su costo en cada sentido?\n¿Qué pasa si inventa una respuesta o recibe instrucciones maliciosas?\n¿Los datos usados están autorizados para ese fin?\n¿Quién vigila la solución y puede detenerla?"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#reflexión-final",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#reflexión-final",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": " Reflexión final",
+    "text": "Reflexión final\nElijan un caso de uso de su trabajo: ¿cuál es la decisión, cuál el mayor riesgo y cuál el primer piloto?"
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#tres-ideas-para-llevarse",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#tres-ideas-para-llevarse",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Tres ideas para llevarse",
+    "text": "Tres ideas para llevarse\n\nUna solución de IA es un sistema de componentes, datos y personas.\nLo que suena correcto hay que verificarlo.\nLa organización responde por lo que su IA dice y hace."
+  },
+  {
     "objectID": "clases/202606_diapo02_calidad-gobernanza-sesgos-ia.html#estructura-de-la-sesión",
     "href": "clases/202606_diapo02_calidad-gobernanza-sesgos-ia.html#estructura-de-la-sesión",
     "title": "Data Science y Analytics en Servicios Financieros",
@@ -308,25 +511,32 @@
     "text": "About this site\n\n1 + 1 + 1\n\n[1] 3"
   },
   {
+    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#objetivos-de-la-sesión",
+    "href": "clases/202606_diapo01_introduccion-y-contexto.html#objetivos-de-la-sesión",
+    "title": "Data Science y Analytics en Servicios Financieros",
+    "section": "Objetivos de la sesión",
+    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\nFormular un proyecto de datos a partir de la decisión que busca mejorar.\nReconocer sesgos cognitivos que afectan decisiones financieras.\nAuditar un proyecto con el Decision Stack.\nDetectar sesgo de representación, sesgo histórico y data leakage."
+  },
+  {
     "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#estructura-de-la-sesión",
     "href": "clases/202606_diapo01_introduccion-y-contexto.html#estructura-de-la-sesión",
     "title": "Data Science y Analytics en Servicios Financieros",
     "section": "Estructura de la Sesión",
-    "text": "Estructura de la Sesión\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\n1\n20 min\nContexto y motivación\n\n\n2\n35 min\nDecision Science\n\n\n3\n20 min\nFramework organizacional\n\n\n4\n30 min\nEnemigos silenciosos de los datos"
+    "text": "Estructura de la Sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\n1\n15 min\nContexto y motivación\n\n\n2\n30 min\nDecision Science\n\n\n3\n25 min\nFramework organizacional\n\n\n4\n30 min\nEnemigos silenciosos de los datos\n\n\nActividad\n15 min\nAuditoría con el Decision Stack\n\n\nCierre\n5 min\nIdeas clave y próxima clase"
   },
   {
     "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#contexto-actual",
     "href": "clases/202606_diapo01_introduccion-y-contexto.html#contexto-actual",
     "title": "Data Science y Analytics en Servicios Financieros",
     "section": "Contexto actual",
-    "text": "Contexto actual\n\nEl volumen global de datos crece a más de 40% anual (IDC, 2024).\nSin embargo, solo ~30% de las empresas afirma ser realmente data-driven (McKinsey, 2023).\nEl valor no está en acumular datos, sino en transformarlos en decisiones.\nLa complejidad actual exige modelos predictivos, arquitecturas modernas y procesos guiados por evidencia."
+    "text": "Contexto actual\n\nEl volumen de datos disponibles crece de forma acelerada.\nSin embargo, solo 23,9% de las grandes empresas encuestadas se declara data-driven (NewVantage Partners, 2023).\nEl valor no está en acumular datos, sino en transformarlos en decisiones.\nLa complejidad actual exige modelos predictivos, arquitecturas modernas y procesos guiados por evidencia."
   },
   {
     "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#rol-de-la-ia",
     "href": "clases/202606_diapo01_introduccion-y-contexto.html#rol-de-la-ia",
     "title": "Data Science y Analytics en Servicios Financieros",
     "section": "Rol de la IA",
-    "text": "Rol de la IA\n\n\nLa IA permite extraer patrones, predecir comportamientos y automatizar decisiones.\nIntegra datos estructurados y no estructurados\n(texto, audio, imágenes, PDFs, transacciones, logs).\nLos modelos actuales (ML + LLMs) permiten:\n\nExtraer señales desde fuentes no tradicionales.\nRecuperar + generar contenido (RAG).\nAcelerar la velocidad y calidad de las decisiones.\n\nObjetivo central: reducir incertidumbre y mejorar resultados."
+    "text": "Rol de la IA\n\n\nLa IA permite extraer patrones, predecir comportamientos y automatizar decisiones.\nIntegra datos estructurados y no estructurados\n(texto, audio, imágenes, PDFs, transacciones, logs).\nLos modelos actuales (machine learning + LLMs) permiten:\n\nExtraer señales desde fuentes no tradicionales.\nResponder con documentos propios: un LLM (modelo de lenguaje) apoyado en RAG (busca la información y luego redacta).\nAcelerar la velocidad y calidad de las decisiones.\n\nObjetivo central: reducir incertidumbre y mejorar resultados."
   },
   {
     "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#por-qué-es-difícil-ser-data-driven",
@@ -340,77 +550,112 @@
     "href": "clases/202606_diapo01_introduccion-y-contexto.html#pregunta",
     "title": "Data Science y Analytics en Servicios Financieros",
     "section": " Pregunta",
-    "text": "Pregunta\n\nEn su experiencia (laboral o como clientes): ¿qué institución les ha sorprendido por usar bien los datos, y cuál por usarlos mal?"
-  },
-  {
-    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#instituciones-basadas-en-datos",
-    "href": "clases/202606_diapo01_introduccion-y-contexto.html#instituciones-basadas-en-datos",
-    "title": "Data Science y Analytics en Servicios Financieros",
-    "section": "Instituciones basadas en datos",
-    "text": "Instituciones basadas en datos\n\nLa diferencia entre decisiones intuitivas y decisiones basadas en datos es crítica.\nEjemplo cotidiano:\nElegir entre dos ofertas laborales (mayor salario vs. mejor calidad de vida).\nPodemos decidir por instinto o mediante una evaluación sistemática de factores.\nUna organización data-driven hace lo mismo:\n\ndefine el problema\nrecopila evidencia\nevalúa escenarios\nelige la opción con mayor retorno esperado\nreduce el espacio de incertidumbre\n\nEste es el territorio de Decision Science."
+    "text": "Pregunta\nEn su experiencia (laboral o como clientes): ¿qué institución les ha sorprendido por usar bien los datos, y cuál por usarlos mal?"
   },
   {
     "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#qué-es-decision-science",
     "href": "clases/202606_diapo01_introduccion-y-contexto.html#qué-es-decision-science",
     "title": "Data Science y Analytics en Servicios Financieros",
     "section": "¿Qué es Decision Science?",
-    "text": "¿Qué es Decision Science?\n\nLa Decision Science es el campo interdisciplinario que:\n\nCombina estadística, economía, psicología, modelos computacionales y negocio.\nCrea procesos estructurados para mejorar decisiones bajo incertidumbre.\nTraduce datos + modelos en acciones concretas que generan impacto.\nPermite diseñar decisiones que sean:\n\ninformadas,\nrepetibles,\nmedibles,\nalineadas a objetivos estratégicos.\n\n\nIdea clave:\nLos datos no toman decisiones, las decisiones se diseñan."
+    "text": "¿Qué es Decision Science?\n\nLa Decision Science es el campo interdisciplinario que:\n\nCombina estadística, economía, psicología, modelos computacionales y negocio.\nCrea procesos estructurados para mejorar decisiones bajo incertidumbre.\nTraduce datos + modelos en acciones concretas.\nBusca decisiones informadas, repetibles, medibles y alineadas a la estrategia.\n\nIdea clave: los datos no toman decisiones; las decisiones se diseñan."
   },
   {
-    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#ejemplo-cotidiano-de-decisión",
-    "href": "clases/202606_diapo01_introduccion-y-contexto.html#ejemplo-cotidiano-de-decisión",
+    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#intuición-vs.-decisión-estructurada",
+    "href": "clases/202606_diapo01_introduccion-y-contexto.html#intuición-vs.-decisión-estructurada",
     "title": "Data Science y Analytics en Servicios Financieros",
-    "section": "Ejemplo cotidiano de decisión",
-    "text": "Ejemplo cotidiano de decisión\nConsidera dos opciones:\n\nOferta A: mayor salario, pero requiere relocalización.\n\nOferta B: menor salario, pero mejor equilibrio vida/trabajo."
-  },
-  {
-    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#sesgos-más-allá-de-los-datos",
-    "href": "clases/202606_diapo01_introduccion-y-contexto.html#sesgos-más-allá-de-los-datos",
-    "title": "Data Science y Analytics en Servicios Financieros",
-    "section": "Sesgos más allá de los datos",
-    "text": "Sesgos más allá de los datos\nIncluso con modelos y datos perfectos, los seres humanos tenemos sesgos que afectan la decisión:\n\nConfirmation bias: buscamos información que confirma lo que creemos.\nAnchoring bias: nos quedamos anclados a un valor inicial (ej.: precio en un “cyber”).\nLoss aversion: perder duele más que ganar lo mismo.\nAvailability heuristic: sobreestimamos eventos fáciles de recordar (accidentes aéreos)."
-  },
-  {
-    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#pregunta-1",
-    "href": "clases/202606_diapo01_introduccion-y-contexto.html#pregunta-1",
-    "title": "Data Science y Analytics en Servicios Financieros",
-    "section": " Pregunta",
-    "text": "Pregunta\n\n¿A alguien le ha pasado el anchoring bias comprando algo en un Cyber/Black Friday, o el loss aversion al no vender una acción que bajó de precio?"
+    "section": "Intuición vs. decisión estructurada",
+    "text": "Intuición vs. decisión estructurada\nUna solicitud de crédito de consumo, en el límite de la política:\n\n\n\nDecisión intuitiva: el ejecutivo aprueba o rechaza según su impresión. Es rápida, pero difícil de justificar, repetir y evaluar.\n\n\n\nDecisión estructurada: se definen el objetivo, las alternativas (aprobar, rechazar, aprobar un monto menor), la probabilidad de pago y el costo de equivocarse.\n\n\nLo mismo aplica al fijar un precio o asignar un portafolio."
   },
   {
     "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#sobre-la-racionalidad-limitada",
     "href": "clases/202606_diapo01_introduccion-y-contexto.html#sobre-la-racionalidad-limitada",
     "title": "Data Science y Analytics en Servicios Financieros",
     "section": "Sobre la racionalidad limitada",
-    "text": "Sobre la racionalidad limitada\nLa teoría asume decisiones racionales:\n\ninformación completa\ntiempo infinito\nsin emociones\nsin sesgos"
+    "text": "Sobre la racionalidad limitada\nLa teoría clásica supone información completa, capacidad ilimitada de cálculo y preferencias claras. En la práctica:\n\nTenemos límites cognitivos.\nLa información es incompleta.\nOperamos bajo presión de tiempo.\nLas emociones y el riesgo percibido influyen.\n\nEs la idea de racionalidad limitada (Herbert Simon): modelos y datos ayudan a compensar esas limitaciones."
+  },
+  {
+    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#sesgos-más-allá-de-los-datos",
+    "href": "clases/202606_diapo01_introduccion-y-contexto.html#sesgos-más-allá-de-los-datos",
+    "title": "Data Science y Analytics en Servicios Financieros",
+    "section": "Sesgos más allá de los datos",
+    "text": "Sesgos más allá de los datos\nIncluso con buenos modelos y datos, las personas tenemos sesgos que afectan la decisión:\n\nConfirmation bias: buscamos información que confirma lo que creemos.\nAnchoring bias: nos quedamos anclados a un valor inicial (ej.: precio en un “cyber”).\nLoss aversion: perder duele más que ganar lo mismo.\nAvailability heuristic: sobreestimamos eventos fáciles de recordar (accidentes aéreos)."
+  },
+  {
+    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#pregunta-1",
+    "href": "clases/202606_diapo01_introduccion-y-contexto.html#pregunta-1",
+    "title": "Data Science y Analytics en Servicios Financieros",
+    "section": " Pregunta",
+    "text": "Pregunta\n¿A alguien le ha pasado el anchoring bias comprando algo en un Cyber/Black Friday, o el loss aversion al no vender una acción que bajó de precio?"
+  },
+  {
+    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#sesgos-en-decisiones-financieras",
+    "href": "clases/202606_diapo01_introduccion-y-contexto.html#sesgos-en-decisiones-financieras",
+    "title": "Data Science y Analytics en Servicios Financieros",
+    "section": "Sesgos en decisiones financieras",
+    "text": "Sesgos en decisiones financieras\nEstos sesgos aparecen en:\n\ndecisiones de riesgo\ninversiones\nevaluación de campañas\naprobación de créditos\n\nDecision Science busca mitigarlos mediante procesos estructurados."
   },
   {
     "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#el-método-científico-como-base",
     "href": "clases/202606_diapo01_introduccion-y-contexto.html#el-método-científico-como-base",
     "title": "Data Science y Analytics en Servicios Financieros",
     "section": "El método científico como base",
-    "text": "El método científico como base\nEl método científico propone un ciclo estructurado:\n\nObservación\n\nPlanteamiento de hipótesis\n\nExperimentación / Medición\n\nAnálisis de resultados\n\nConclusión"
+    "text": "El método científico como base\nEl método científico propone un ciclo estructurado:\n\nObservación\nPlanteamiento de hipótesis\nExperimentación / Medición\nAnálisis de resultados\nConclusión"
   },
   {
-    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#toda-decisión-es-una-predicción",
-    "href": "clases/202606_diapo01_introduccion-y-contexto.html#toda-decisión-es-una-predicción",
+    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#el-ciclo-aplicado-a-decisiones",
+    "href": "clases/202606_diapo01_introduccion-y-contexto.html#el-ciclo-aplicado-a-decisiones",
     "title": "Data Science y Analytics en Servicios Financieros",
-    "section": "Toda decisión es una predicción",
-    "text": "Toda decisión es una predicción\nCada decisión —en salud, finanzas o negocios— implica una predicción:\n\nAprobar un crédito → predicción de pago/no pago.\n\nDeterminar un precio → predicción de demanda.\n\nAsignar un portafolio → predicción de retornos y riesgos.\n\nAceptar un trabajo → predicción de bienestar futuro."
+    "section": "El ciclo aplicado a decisiones",
+    "text": "El ciclo aplicado a decisiones\n\nLas hipótesis = propuestas de acción.\nLos experimentos = pilotos, A/B testing, simulaciones.\nEl análisis = evidencia cuantitativa sobre qué funciona.\n\nNo se trata de “tener razón”, sino de aprender."
+  },
+  {
+    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#toda-decisión-implica-una-predicción",
+    "href": "clases/202606_diapo01_introduccion-y-contexto.html#toda-decisión-implica-una-predicción",
+    "title": "Data Science y Analytics en Servicios Financieros",
+    "section": "Toda decisión implica una predicción",
+    "text": "Toda decisión implica una predicción\n\nAprobar un crédito → predicción de pago/no pago.\nDeterminar un precio → predicción de demanda.\nAsignar un portafolio → predicción de retornos y riesgos.\nAceptar un trabajo → predicción de bienestar futuro."
+  },
+  {
+    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#predecir-no-es-decidir",
+    "href": "clases/202606_diapo01_introduccion-y-contexto.html#predecir-no-es-decidir",
+    "title": "Data Science y Analytics en Servicios Financieros",
+    "section": "Predecir no es decidir",
+    "text": "Predecir no es decidir\nUna buena decisión requiere:\n\nuna predicción: datos, modelos, escenarios e incertidumbre\nun objetivo: qué significa un mejor resultado\nlos costos de equivocarse en cada sentido\nuna medición del impacto\n\nPredecir es un insumo; decidir es elegir qué hacer con esa predicción."
   },
   {
     "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#the-decision-stack",
     "href": "clases/202606_diapo01_introduccion-y-contexto.html#the-decision-stack",
     "title": "Data Science y Analytics en Servicios Financieros",
     "section": "The Decision Stack",
-    "text": "The Decision Stack\n\nPara que los datos generen impacto, se debe comenzar arriba, en la decisión:\n\nDecision\n\n¿Qué decisión específica vamos a mejorar?\n\nObjective\n\n¿Qué significa “mejor”?\n\n¿Mayor retorno? ¿Menor riesgo? ¿Mayor conversión?\n\nAlternatives\n\nDistintas políticas, reglas, modelos, precios."
+    "text": "The Decision Stack\nPara que los datos generen impacto, se comienza arriba, en la decisión:\n\n\n\n\n\n\n\n\nNivel\nPregunta\n\n\n\n\n1. Decision\n¿Qué decisión específica vamos a mejorar?\n\n\n2. Objective\n¿Qué significa “mejor”? ¿Retorno, riesgo, conversión?\n\n\n3. Alternatives\n¿Qué políticas, reglas, modelos o precios comparamos?\n\n\n4. Uncertainty\n¿Qué no sabemos y cómo lo cuantificamos?"
+  },
+  {
+    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#the-decision-stack-continuación",
+    "href": "clases/202606_diapo01_introduccion-y-contexto.html#the-decision-stack-continuación",
+    "title": "Data Science y Analytics en Servicios Financieros",
+    "section": "The Decision Stack (continuación)",
+    "text": "The Decision Stack (continuación)\n\n\n\n\n\n\n\nNivel\nPregunta\n\n\n\n\n5. Models\n¿Qué herramientas reducen esa incertidumbre?\n\n\n6. Data\n¿Qué datos necesitamos? Son insumo, no punto de partida.\n\n\n7. Action\n¿Cómo se implementa y se monitorea?\n\n\n\nIdea clave: los proyectos exitosos empiezan por la decisión, no por los datos.\n\nVersión de 7 niveles usada en este curso; es distinta del Decision Stack de Martin Eriksson, orientado a estrategia de producto."
+  },
+  {
+    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#caso-aplicado-aumento-de-cupo",
+    "href": "clases/202606_diapo01_introduccion-y-contexto.html#caso-aplicado-aumento-de-cupo",
+    "title": "Data Science y Analytics en Servicios Financieros",
+    "section": "Caso aplicado: aumento de cupo",
+    "text": "Caso aplicado: aumento de cupo\n\n\n\n\n\n\n\n\nNivel\nEn el caso (ilustrativo)\n\n\n\n\n1. Decision\n¿A qué clientes ofrecer más cupo en su tarjeta este mes?\n\n\n2. Objective\nMaximizar margen ajustado por riesgo a 12 meses\n\n\n3. Alternatives\nNo ofrecer, ofrecer +20% u ofrecer +50%\n\n\n4. Uncertainty\n¿Usará el cupo? ¿Subirá su probabilidad de mora?"
+  },
+  {
+    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#caso-aplicado-continuación",
+    "href": "clases/202606_diapo01_introduccion-y-contexto.html#caso-aplicado-continuación",
+    "title": "Data Science y Analytics en Servicios Financieros",
+    "section": "Caso aplicado (continuación)",
+    "text": "Caso aplicado (continuación)\n\n\n\n\n\n\n\n\nNivel\nEn el caso (ilustrativo)\n\n\n\n\n5. Models\nPropensión de uso y probabilidad de mora según el cupo\n\n\n6. Data\nUso y pagos previos, disponibles antes de la oferta\n\n\n7. Action\nPiloto con grupo de control, seguimiento mensual y criterio de detención\n\n\n\nPara discutir: ¿qué cambia si partimos por “tenemos muchos datos, ¿qué hacemos con ellos?”"
   },
   {
     "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#triaging-y-calidad-de-datos",
     "href": "clases/202606_diapo01_introduccion-y-contexto.html#triaging-y-calidad-de-datos",
     "title": "Data Science y Analytics en Servicios Financieros",
     "section": "Triaging y calidad de datos",
-    "text": "Triaging y calidad de datos\nNo todos los datos valen la pena: hay que priorizar los que tengan impacto potencial, disponibilidad, costo razonable y alineación con la decisión — y validar que estén completos, vigentes y libres de outliers antes de usarlos.\n\nBuenos datos → buenos modelos → mejores decisiones. (Más adelante veremos qué falla cuando esto no se cumple.)"
+    "text": "Triaging y calidad de datos\nNo todos los datos valen la pena. Se priorizan según:\n\nimpacto potencial en la decisión\ndisponibilidad al momento de decidir\ncosto razonable\n\nAntes de usarlos: validar que estén completos y vigentes, y revisar los valores atípicos (en fraude, el atípico puede ser la señal)."
   },
   {
     "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#por-qué-fallan-los-proyectos-data-driven",
@@ -455,25 +700,235 @@
     "text": "Enemigo 3: Data Leakage\nDefinición: el modelo usa, durante el entrenamiento, información que no estará disponible en el momento real de predecir. Por eso parece perfecto en pruebas y falla en producción."
   },
   {
+    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#mini-caso-qué-enemigo-ven",
+    "href": "clases/202606_diapo01_introduccion-y-contexto.html#mini-caso-qué-enemigo-ven",
+    "title": "Data Science y Analytics en Servicios Financieros",
+    "section": " Mini-caso: ¿qué enemigo ven?",
+    "text": "Mini-caso: ¿qué enemigo ven?\n\n\nUn scoring para microempresas se entrena casi solo con negocios de la capital.\nUn modelo de mora incluye las llamadas de cobranza hechas durante el período que predice.\nUn modelo para asignar ascensos aprende de las promociones de los últimos 15 años.\n\n3 minutos en parejas: identifiquen el enemigo y propongan cómo comprobarlo."
+  },
+  {
     "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#gobernanza-en-acción-las-5-preguntas-antes-de-aprobar-un-proyecto-de-ia",
     "href": "clases/202606_diapo01_introduccion-y-contexto.html#gobernanza-en-acción-las-5-preguntas-antes-de-aprobar-un-proyecto-de-ia",
     "title": "Data Science y Analytics en Servicios Financieros",
     "section": "Gobernanza en acción: las 5 preguntas antes de aprobar un proyecto de IA",
-    "text": "Gobernanza en acción: las 5 preguntas antes de aprobar un proyecto de IA\n\n\n¿Quién está representado en estos datos? ¿Quién falta?\n¿Estos datos reflejan decisiones justas del pasado, o las repiten?\n¿Hay información aquí que no tendríamos disponible al momento de decidir?\n¿Qué tan limpia y confiable es esta data?\n¿Quién vigila el modelo una vez en producción, y qué pasa si falla?"
+    "text": "Gobernanza en acción: las 5 preguntas antes de aprobar un proyecto de IA\n\n¿Quién está representado en estos datos? ¿Quién falta?\n¿Estos datos reflejan decisiones justas del pasado, o las repiten?\n¿Hay información aquí que no tendríamos disponible al momento de decidir?\n¿Qué tan limpia y confiable es esta data?\n¿Quién vigila el modelo una vez en producción, y qué pasa si falla?"
   },
   {
     "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#cuadro-de-decisión",
     "href": "clases/202606_diapo01_introduccion-y-contexto.html#cuadro-de-decisión",
     "title": "Data Science y Analytics en Servicios Financieros",
     "section": "Cuadro de decisión",
-    "text": "Cuadro de decisión\n\n\n\n\n\n\n\n\n\n\nPregunta\nSí\nCon riesgo\nNo\n\n\n\n\n¿Grupos representados?\nAdelante\nLimitar alcance\nNo aprobar\n\n\n¿Histórico justo?\nAdelante\nAuditar y limpiar\nNo aprobar\n\n\n¿Sin leakage?\nAdelante\nRemover variables\nNo aprobar\n\n\n¿Datos limpios y monitoreados?\nAdelante\nInvertir antes de lanzar\nNo aprobar\n\n\n\nCriterio: al menos 3 de 4 deben ser “Sí” o “Con riesgo + plan concreto”."
+    "text": "Cuadro de decisión\n\n\n\n\n\n\n\n\n\n\nPregunta\nSí\nCon riesgo\nNo\n\n\n\n\n¿Grupos representados?\nAdelante\nLimitar alcance\nNo aprobar\n\n\n¿Histórico justo?\nAdelante\nAuditar y corregir\nNo aprobar\n\n\n¿Sin leakage?\nAdelante\nRevisar y revalidar\nNo aprobar\n\n\n¿Datos confiables?\nAdelante\nInvertir antes de lanzar\nNo aprobar\n\n\n¿Monitoreo con responsable?\nAdelante\nCompletar el plan\nNo aprobar\n\n\n\nCriterio: un solo “No” bloquea. Cada “Con riesgo” exige plan, responsable y fecha."
   },
   {
-    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#glosario-complemento",
-    "href": "clases/202606_diapo01_introduccion-y-contexto.html#glosario-complemento",
+    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#actividad-01-auditoría-con-el-decision-stack",
+    "href": "clases/202606_diapo01_introduccion-y-contexto.html#actividad-01-auditoría-con-el-decision-stack",
     "title": "Data Science y Analytics en Servicios Financieros",
-    "section": "Glosario (complemento)",
-    "text": "Glosario (complemento)\n\n\n\n\n\n\n\n\nTérmino\nDefinición simple\n\n\n\n\nSesgo de representación\nEl dataset no incluye a todos los grupos que el modelo afectará\n\n\nSesgo histórico\nEl dataset refleja decisiones injustas del pasado y el modelo las repite\n\n\nData Leakage\nInformación que solo existe después del evento que se quiere predecir, filtrada al entrenamiento"
+    "section": "Actividad 01: auditoría con el Decision Stack",
+    "text": "Actividad 01: auditoría con el Decision Stack\nEscenario: modelo de incumplimiento de créditos de BancoRetail S.A.\n\nEvaluación propia, sin LLM: diagnostiquen los 7 niveles.\nEvaluación con LLM, usando el prompt entregado.\nComparación: ¿qué vio cada evaluación que la otra no?\n\nTiempo total: 15 minutos."
+  },
+  {
+    "objectID": "clases/202606_diapo01_introduccion-y-contexto.html#tres-ideas-para-llevarse",
+    "href": "clases/202606_diapo01_introduccion-y-contexto.html#tres-ideas-para-llevarse",
+    "title": "Data Science y Analytics en Servicios Financieros",
+    "section": "Tres ideas para llevarse",
+    "text": "Tres ideas para llevarse\n\nSe parte por la decisión, no por los datos.\nPredecir es un insumo: decidir exige objetivos, alternativas y costos.\nDatos que parecen limpios pueden fallar por representación, historia o leakage.\n\nPróxima clase: modelos, calidad de datos e interpretación de resultados."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#objetivos-de-la-sesión",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#objetivos-de-la-sesión",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Objetivos de la sesión",
+    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\nDistinguir qué tipo de IA sirve para qué problema.\nFormular un caso de uso a partir de la decisión que busca mejorar.\nAnalizar experiencias reales de IA con el Decision Stack.\nDetectar sesgo de representación, sesgo histórico y data leakage."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#estructura-de-la-sesión",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#estructura-de-la-sesión",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Estructura de la Sesión",
+    "text": "Estructura de la Sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\n1\n15 min\nQué puede hacer la IA hoy en banca\n\n\n2\n30 min\nDecisión y Decision Stack\n\n\n3\n20 min\nExperiencias con IA: tres casos\n\n\n4\n30 min\nEnemigos silenciosos de los datos\n\n\nCierre\n25 min\nActividad 01 (20) e ideas clave (5)"
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#tres-formas-de-usar-ia",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#tres-formas-de-usar-ia",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Tres formas de usar IA",
+    "text": "Tres formas de usar IA\n\n\n\n\n\n\n\n\n\nTipo\nQué hace\nEjemplo en banca\n\n\n\n\nPredictiva\nEstima la probabilidad de un resultado\nMora, fraude, fuga de clientes\n\n\nGenerativa\nProduce y resume texto u otro contenido\nResponder consultas sobre documentos internos\n\n\nAgentes\nEncadenan pasos y usan herramientas\nReunir antecedentes y preparar un informe"
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#qué-cambia-con-la-ia-generativa",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#qué-cambia-con-la-ia-generativa",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Qué cambia con la IA generativa",
+    "text": "Qué cambia con la IA generativa\n\n\nTrabaja con datos no estructurados: texto, audio, imágenes, PDFs.\nUn LLM (modelo de lenguaje) puede apoyarse en RAG: primero busca en documentos propios y luego redacta.\nSe usa en lenguaje natural, por lo que llega a áreas no técnicas.\nSus respuestas son plausibles, no necesariamente correctas.\n\nObjetivo central: mejorar decisiones y procesos, no “tener IA”."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#por-qué-cuesta-capturar-valor",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#por-qué-cuesta-capturar-valor",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "¿Por qué cuesta capturar valor?",
+    "text": "¿Por qué cuesta capturar valor?\nSolo 23,9% de las grandes empresas encuestadas se declaraba data-driven (NewVantage Partners, 2023).\n\n\nDatos dispersos, desordenados o sin gobierno.\nFalta de claridad sobre la decisión que se quiere mejorar.\nPoca alineación entre áreas (TI, riesgo, operaciones, finanzas).\nBaja adopción por parte del negocio."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#pregunta",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#pregunta",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": " Pregunta",
+    "text": "Pregunta\n¿Qué experiencia con IA han tenido, en el trabajo o como clientes, que haya funcionado bien? ¿Y una que haya fallado?"
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#qué-es-decision-science",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#qué-es-decision-science",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "¿Qué es Decision Science?",
+    "text": "¿Qué es Decision Science?\n\nEs el campo interdisciplinario que combina estadística, economía, psicología y negocio para mejorar decisiones bajo incertidumbre.\nFrente a una herramienta de IA, permite preguntar: ¿qué decisión mejora y cómo lo sabremos?\nIdea clave: los datos y los modelos no toman decisiones; las decisiones se diseñan."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#intuición-vs.-decisión-estructurada",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#intuición-vs.-decisión-estructurada",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Intuición vs. decisión estructurada",
+    "text": "Intuición vs. decisión estructurada\nUna solicitud de crédito de consumo, en el límite de la política:\n\n\n\nDecisión intuitiva: el ejecutivo aprueba o rechaza según su impresión. Es rápida, pero difícil de justificar, repetir y evaluar.\n\n\n\nDecisión estructurada: se definen el objetivo, las alternativas (aprobar, rechazar, aprobar un monto menor), la probabilidad de pago y el costo de equivocarse."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#sesgos-de-quien-decide",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#sesgos-de-quien-decide",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Sesgos de quien decide",
+    "text": "Sesgos de quien decide\nNuestra racionalidad es limitada: poco tiempo, información incompleta y atajos mentales.\n\n\nConfirmation bias: buscamos información que confirma lo que creemos.\nAnchoring bias: nos anclamos a un valor inicial (ej.: precio en un “cyber”).\nLoss aversion: perder duele más que ganar lo mismo.\nAvailability heuristic: sobreestimamos eventos fáciles de recordar.\n\nPara comentar: ¿cuál de estos han visto al evaluar un proyecto o una campaña?"
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#predecir-no-es-decidir",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#predecir-no-es-decidir",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Predecir no es decidir",
+    "text": "Predecir no es decidir\n\nAprobar un crédito, fijar un precio o asignar un portafolio implica predecir. Pero decidir requiere además un objetivo, alternativas, los costos de equivocarse y una medición del impacto.\n\n\n\nLa predicción es un insumo; decidir es elegir qué hacer con ella."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#the-decision-stack",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#the-decision-stack",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "The Decision Stack",
+    "text": "The Decision Stack\n\n\nIdea clave: los proyectos parten por la decisión, no por la tecnología.\n\n\nVersión de 7 niveles usada en este curso; es distinta del Decision Stack de Martin Eriksson, orientado a estrategia de producto."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#caso-aplicado-aumento-de-cupo",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#caso-aplicado-aumento-de-cupo",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Caso aplicado: aumento de cupo",
+    "text": "Caso aplicado: aumento de cupo\n\n\n\n\n\n\n\n\nNivel\nEn el caso (ilustrativo)\n\n\n\n\n1. Decision\n¿A qué clientes ofrecer más cupo en su tarjeta este mes?\n\n\n2. Objective\nMaximizar margen ajustado por riesgo a 12 meses\n\n\n3. Alternatives\nNo ofrecer, ofrecer +20% u ofrecer +50%\n\n\n4. Uncertainty\n¿Usará el cupo? ¿Subirá su probabilidad de mora?\n\n\n5. Models\nPropensión de uso y probabilidad de mora según el cupo\n\n\n6. Data\nUso y pagos previos, disponibles antes de la oferta\n\n\n7. Action\nPiloto con grupo de control, seguimiento mensual y criterio de detención\n\n\n\n\nPara discutir: ¿qué cambia si partimos por “tenemos un modelo, ¿dónde lo usamos?”?"
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#por-qué-fallan-los-proyectos",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#por-qué-fallan-los-proyectos",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "¿Por qué fallan los proyectos?",
+    "text": "¿Por qué fallan los proyectos?\n\n\n\n\n\n\n\n\nProblema\nDescripción\n\n\n\n\nProblema mal definido\nModelo construido sin una decisión clara asociada\n\n\nMétricas de éxito poco claras\nEl éxito técnico no coincide con el del negocio\n\n\nMala calidad de datos\nDatos desordenados, incompletos o irrelevantes\n\n\nDesconexión negocio–analytics\nPoco compromiso y expectativas poco realistas\n\n\nModelos que no se implementan\nNo llegan a producción\n\n\nFalta de experimentación\nSe decide “por costumbre”, sin evidencia\n\n\n\nRegla de oro: un buen modelo vale cero si no cambia decisiones reales."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#cómo-leeremos-cada-caso",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#cómo-leeremos-cada-caso",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Cómo leeremos cada caso",
+    "text": "Cómo leeremos cada caso\nTres niveles del Decision Stack:\n\nDecision: ¿qué decisión o tarea mejora?\nData: ¿con qué información trabaja?\nAction: ¿cómo se controla y se mide?\n\n\nLas cifras provienen de las propias empresas o de prensa. La lectura con el Stack es una interpretación para la clase."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#caso-1-morgan-stanley-asesoría",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#caso-1-morgan-stanley-asesoría",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Caso 1: Morgan Stanley (asesoría)",
+    "text": "Caso 1: Morgan Stanley (asesoría)\n\nQué hicieron: un asistente basado en GPT-4 para que los asesores consulten cerca de 100.000 documentos internos (disponible desde 2023).\nResultado reportado: más de 98% de los equipos de asesores lo usa activamente (cifra de la empresa y de OpenAI).\nLectura:\n\nDecision: encontrar la información correcta para asesorar.\nData: conocimiento propio de la firma.\nAction: el asesor sigue siendo quien responde al cliente.\n\nPregunta: ¿uso es lo mismo que valor?"
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#caso-2-jpmorgan-coin-contratos",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#caso-2-jpmorgan-coin-contratos",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Caso 2: JPMorgan COiN (contratos)",
+    "text": "Caso 2: JPMorgan COiN (contratos)\n\nQué hicieron: software de machine learning para interpretar contratos de crédito comercial (en marcha desde 2016).\nResultado reportado: una tarea que tomaba 360.000 horas anuales de abogados y ejecutivos pasó a resolverse en segundos, con menos errores (Bloomberg, 2017).\nLectura:\n\nDecision: qué condiciones contiene cada contrato.\nData: documentos con estructura relativamente repetitiva.\nAction: ¿quién revisa las excepciones?\n\nOjo: es IA anterior a los LLMs. No todo caso valioso requiere IA generativa."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#caso-3-klarna-atención-de-clientes",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#caso-3-klarna-atención-de-clientes",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Caso 3: Klarna (atención de clientes)",
+    "text": "Caso 3: Klarna (atención de clientes)\n\n2024: anuncia que su asistente atendió en un mes 2,3 millones de conversaciones, cerca de dos tercios de los chats, un trabajo equivalente a 700 agentes de tiempo completo.\n2025: su CEO reconoce que priorizar la automatización afectó la calidad y anuncia la vuelta a contratar personas. El modelo pasa a ser híbrido: la empresa sigue usando IA intensivamente.\nLectura:\n\nObjective: ¿costo, rapidez o calidad de la solución?\nAction: ¿cuándo se deriva a una persona?"
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#discusión-tres-casos",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#discusión-tres-casos",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": " Discusión: tres casos",
+    "text": "Discusión: tres casos\n\nEn grupos, 5 minutos:\n\n¿Cuál de los tres tiene la decisión mejor definida?\n¿Qué métrica le habrían pedido a Klarna antes del lanzamiento?\n¿Qué proceso de su organización se parece a alguno? ¿Qué nivel del Stack está más débil?"
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#más-allá-de-datos-sucios",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#más-allá-de-datos-sucios",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Más allá de “datos sucios”",
+    "text": "Más allá de “datos sucios”\n\nLa mala calidad no es el único problema que hunde un proyecto\nHay fallas estructurales que pasan una revisión básica y aun así rompen un modelo\nNo son los sesgos de quien decide: estos viven dentro de los datos, incluso sin intención de discriminar"
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#tres-enemigos-frecuentes",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#tres-enemigos-frecuentes",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Tres enemigos frecuentes",
+    "text": "Tres enemigos frecuentes\n\n\n\n\n\n\n\n\nEnemigo\nEn una frase\n\n\n\n\nRepresentación\nFalta un grupo en los datos\n\n\nHistórico\nLos datos repiten decisiones injustas del pasado\n\n\nLeakage\nEl modelo “ve” información que no tendrá disponible en la realidad"
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#enemigo-1-sesgo-de-representación",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#enemigo-1-sesgo-de-representación",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Enemigo 1: Sesgo de Representación",
+    "text": "Enemigo 1: Sesgo de Representación\nDefinición: los datos no representan a toda la población que el modelo afectará."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#enemigo-2-sesgo-histórico",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#enemigo-2-sesgo-histórico",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Enemigo 2: Sesgo Histórico",
+    "text": "Enemigo 2: Sesgo Histórico\nDefinición: el modelo aprende de decisiones del pasado y, si eran injustas, las repite a escala."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#enemigo-3-data-leakage",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#enemigo-3-data-leakage",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Enemigo 3: Data Leakage",
+    "text": "Enemigo 3: Data Leakage\nDefinición: el modelo usa al entrenar información que no estará disponible al momento de predecir. Parece perfecto en pruebas y falla en producción."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#mini-caso-qué-enemigo-ven",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#mini-caso-qué-enemigo-ven",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": " Mini-caso: ¿qué enemigo ven?",
+    "text": "Mini-caso: ¿qué enemigo ven?\n\n\nUn scoring para microempresas se entrena casi solo con negocios de la capital.\nUn modelo de mora incluye las llamadas de cobranza hechas durante el período que predice.\nUn modelo para asignar ascensos aprende de las promociones de los últimos 15 años.\n\n3 minutos en parejas: identifiquen el enemigo y propongan cómo comprobarlo."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#cuadro-de-decisión-se-aprueba-el-proyecto",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#cuadro-de-decisión-se-aprueba-el-proyecto",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Cuadro de decisión: ¿se aprueba el proyecto?",
+    "text": "Cuadro de decisión: ¿se aprueba el proyecto?\n\n\n\n\n\n\n\n\n\n\nPregunta\nSí\nCon riesgo\nNo\n\n\n\n\n¿Grupos representados?\nAdelante\nLimitar alcance\nNo aprobar\n\n\n¿Histórico justo?\nAdelante\nAuditar y corregir\nNo aprobar\n\n\n¿Sin leakage?\nAdelante\nRevisar y revalidar\nNo aprobar\n\n\n¿Datos confiables?\nAdelante\nInvertir antes de lanzar\nNo aprobar\n\n\n¿Monitoreo con responsable?\nAdelante\nCompletar el plan\nNo aprobar\n\n\n\nCriterio: un solo “No” bloquea. Cada “Con riesgo” exige plan, responsable y fecha."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#actividad-01-auditoría-con-el-decision-stack",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#actividad-01-auditoría-con-el-decision-stack",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Actividad 01: auditoría con el Decision Stack",
+    "text": "Actividad 01: auditoría con el Decision Stack\n\nEscenario: modelo de incumplimiento de créditos de BancoRetail S.A.\n\nEvaluación propia, sin LLM: diagnostiquen los 7 niveles.\nEvaluación con LLM, usando el prompt entregado.\nComparación: ¿qué vio cada evaluación que la otra no?\n\nTiempo total: 20 minutos."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#tres-ideas-para-llevarse",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#tres-ideas-para-llevarse",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Tres ideas para llevarse",
+    "text": "Tres ideas para llevarse\n\nUn caso de uso de IA parte por la decisión, no por la herramienta.\nEl resultado depende de cómo se mide y controla después del lanzamiento.\nLos datos pueden fallar por representación, historia o leakage.\n\nPróxima clase: usar la IA en la práctica, dónde falla y cómo gobernarla."
+  },
+  {
+    "objectID": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#referencias-de-los-casos",
+    "href": "clases/202611_diapo01_decision-a-caso-de-uso-ia.html#referencias-de-los-casos",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Referencias de los casos",
+    "text": "Referencias de los casos\n\nBloomberg. (2017). JPMorgan software does in seconds what took lawyers 360,000 hours. https://www.bloomberg.com/news/articles/2017-02-28/jpmorgan-marshals-an-army-of-developers-to-automate-high-finance\nFast Company. Would you return to a job that tried to replace you with AI? https://fastcompany.com/91648597/would-you-return-to-a-job-that-tried-to-replace-you-with-ai\nNewVantage Partners. (2023). Data and Analytics Leadership Executive Survey. https://prnewswire.com/news-releases/newvantage-partners-a-wavestone-company-releases-2023-data-and-analytics-leadership-executive-survey-301711081.html\nOpenAI. Morgan Stanley (caso de cliente). https://openai.com/index/morgan-stanley/"
   },
   {
     "objectID": "clases/diapo_01.html#contexto-actual",
@@ -725,7 +1180,7 @@
     "href": "clases/diapo_01.html#resultado",
     "title": "Data Science y Analytics en Servicios Financieros",
     "section": "Resultado",
-    "text": "Resultado\n\nCódigo¿Pérdidas?Utilidades\n\n\n\nlibrary(tidyverse)\nlibrary(triangle)\n#set.seed(1234567)\n\nreps = 10000\nutilidad = matrix(NA, nrow = reps, ncol = 1)\nfor (i in 1:reps) {\n  x = sample(c(\"A\",\"B\",\"C\"), 1, replace = TRUE, prob = c(1/4, 1/2, 1/4))\n  if (x == \"A\") {\n    precio = 12\n    cantidad = 110\n  }\n  else if (x == \"B\") {\n    precio = 13\n    cantidad = 100\n  }\n  else {\n    precio = 16\n    cantidad = 80\n  }\n  costo_variable_unitario = rtriangle(1, 9, 13, 11)\n  costo_fijo = 150\n  utilidad[i] = (precio - costo_variable_unitario)*cantidad - costo_fijo\n}\n\nutilidad &lt;- data.frame(utilidad)\n\n\n\n\n\n\n\n\n\n\n\n\n[1] \"Prob(utilidad&lt;0) = 0.3\"\n\n\n\n\n\n\n[1] \"Valor esperado utilidad = 79.03\""
+    "text": "Resultado\n\nCódigo¿Pérdidas?Utilidades\n\n\n\nlibrary(tidyverse)\nlibrary(triangle)\n#set.seed(1234567)\n\nreps = 10000\nutilidad = matrix(NA, nrow = reps, ncol = 1)\nfor (i in 1:reps) {\n  x = sample(c(\"A\",\"B\",\"C\"), 1, replace = TRUE, prob = c(1/4, 1/2, 1/4))\n  if (x == \"A\") {\n    precio = 12\n    cantidad = 110\n  }\n  else if (x == \"B\") {\n    precio = 13\n    cantidad = 100\n  }\n  else {\n    precio = 16\n    cantidad = 80\n  }\n  costo_variable_unitario = rtriangle(1, 9, 13, 11)\n  costo_fijo = 150\n  utilidad[i] = (precio - costo_variable_unitario)*cantidad - costo_fijo\n}\n\nutilidad &lt;- data.frame(utilidad)\n\n\n\n\n\n\n\n\n\n\n\n\n[1] \"Prob(utilidad&lt;0) = 0.3\"\n\n\n\n\n\n\n[1] \"Valor esperado utilidad = 75.98\""
   },
   {
     "objectID": "clases/diapo_01.html#hipótesis-de-los-mercados-eficientes",
@@ -823,13 +1278,13 @@
     "href": "clases/index.html",
     "title": "Clases",
     "section": "",
-    "text": "Clases del curso\n\n\n\n\nDiapositiva 01 (2026-06)\nDescargar PDF\n\n\nDiapositiva 02 (2026-06)\nDescargar PDF\n\n\n\nNo matching items\n\n\n\nMaterial anterior\nVersiones reemplazadas o sesiones previas, mantenidas como referencia.\n\n\n\n\nDiapositiva 01\nDescargar PDF\n\n\nDiapositiva 02\nDescargar PDF\n\n\n\nNo matching items"
+    "text": "Clases del curso\n\n\n\n\nDiapositiva 01 (2026-11)\nDescargar PDF\n\n\nDiapositiva 02 (2026-11)\nDescargar PDF\n\n\n\nNo matching items\n\nLáminas para imprimir (una por página): Clase 01 · Clase 02\n\n\nActividades\n\n\n\n\nActividad 01: auditoría con el Decision Stack\nDescargar PDF\n\n\nActividad 02: un LLM frente a un contrato\nDescargar PDF\n\n\n\nNo matching items\n\n\n\nMaterial anterior\nVersiones reemplazadas o sesiones previas, mantenidas como referencia.\n\n\n\n\nDiapositiva 01\nDescargar PDF\n\n\nDiapositiva 01 (2026-06)\nDescargar PDF\n\n\nDiapositiva 02\nDescargar PDF\n\n\nDiapositiva 02 (2026-06)\nDescargar PDF\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Magíster en Administración de Instituciones de Salud",
+    "title": "Data Science & Analytics",
     "section": "",
-    "text": "Este será el repositorio de los distintos materiales utilizados en el curso."
+    "text": "Este será el repositorio de los distintos materiales utilizados en el módulo."
   }
 ]

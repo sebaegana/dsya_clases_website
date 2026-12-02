@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Clases – Curso Modelos predictivos</title>
+<title>Clases – Data Science &amp; Analytics - Experiencias con IA</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -84,11 +84,39 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-listing_title','listing-pdf',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-listing_title","listing-pdf","listing-title","listing-subtitle","listing-institution","listing-lang","listing-date","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-listing_title","listing-pdf","listing-title","listing-subtitle","listing-lang","listing-date","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
     window['quarto-listings']['listing-clases-actuales'] = new List('listing-clases-actuales', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-actividades .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-listing_title','listing-pdf',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-listing_title","listing-pdf","listing-title","listing-subtitle","listing-author","listing-lang","listing-date","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-actividades'] = new List('listing-actividades', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -112,7 +140,7 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-listing_title','listing-pdf',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-listing_title","listing-pdf","listing-title","listing-subtitle","listing-institution","listing-lang","listing-date","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-listing_title","listing-pdf","listing-title","listing-subtitle","listing-lang","listing-date","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-institution"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -170,7 +198,7 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">Curso Modelos predictivos</span>
+    <span class="navbar-title">Data Science &amp; Analytics - Experiencias con IA</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -212,6 +240,7 @@ window.Quarto = {
    
   <ul>
   <li><a href="#clases-del-curso" id="toc-clases-del-curso" class="nav-link active" data-scroll-target="#clases-del-curso">Clases del curso</a></li>
+  <li><a href="#actividades" id="toc-actividades" class="nav-link" data-scroll-target="#actividades">Actividades</a></li>
   <li><a href="#material-anterior" id="toc-material-anterior" class="nav-link" data-scroll-target="#material-anterior">Material anterior</a></li>
   </ul>
 </nav>
@@ -243,13 +272,32 @@ window.Quarto = {
 <div id="listing-clases-actuales" class="quarto-listing quarto-listing-container-custom">
 <table class="table caption-top">
 <tbody>
-<tr class="odd" data-index="0" data-listing-date-sort="1782792000000" data-listing-file-modified-sort="1782794413303" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2325">
-<td class="listing-title"><a href="../clases/202606_diapo01_introduccion-y-contexto.html">Diapositiva 01 (2026-06)</a></td>
-<td class="listing-pdf"><a href="202606_diapo01_introduccion-y-contexto.pdf" download="">Descargar PDF</a></td>
+<tr class="odd" data-index="0" data-listing-date-sort="1796180400000" data-listing-file-modified-sort="1796187714857" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2300">
+<td class="listing-title"><a href="../clases/202611_diapo01_decision-a-caso-de-uso-ia.html">Diapositiva 01 (2026-11)</a></td>
+<td class="listing-pdf"><a href="202611_diapo01_decision-a-caso-de-uso-ia.pdf" download="">Descargar PDF</a></td>
 </tr>
-<tr class="even" data-index="1" data-listing-date-sort="1782792000000" data-listing-file-modified-sort="1782796385754" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1470">
-<td class="listing-title"><a href="../clases/202606_diapo02_calidad-gobernanza-sesgos-ia.html">Diapositiva 02 (2026-06)</a></td>
-<td class="listing-pdf"><a href="202606_diapo02_calidad-gobernanza-sesgos-ia.pdf" download="">Descargar PDF</a></td>
+<tr class="even" data-index="1" data-listing-date-sort="1796180400000" data-listing-file-modified-sort="1796187714870" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1861">
+<td class="listing-title"><a href="../clases/202611_diapo02_usar-y-gobernar-ia.html">Diapositiva 02 (2026-11)</a></td>
+<td class="listing-pdf"><a href="202611_diapo02_usar-y-gobernar-ia.pdf" download="">Descargar PDF</a></td>
+</tr>
+</tbody>
+</table>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<p>Láminas para imprimir (una por página): <a href="202611_diapo01_decision-a-caso-de-uso-ia_laminas.pdf">Clase 01</a> · <a href="202611_diapo02_usar-y-gobernar-ia_laminas.pdf">Clase 02</a></p>
+</section>
+<section id="actividades" class="level1">
+<h1>Actividades</h1>
+<div id="listing-actividades" class="quarto-listing quarto-listing-container-custom">
+<table class="table caption-top">
+<tbody>
+<tr class="odd" data-index="0" data-listing-date-sort="1796180400000" data-listing-file-modified-sort="1796187714853" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="527">
+<td class="listing-title"><a href="../clases/202611_actividad01_auditoria-decision-stack.pdf">Actividad 01: auditoría con el Decision Stack</a></td>
+<td class="listing-pdf"><a href="202611_actividad01_auditoria-decision-stack.pdf" download="">Descargar PDF</a></td>
+</tr>
+<tr class="even" data-index="1" data-listing-date-sort="1796180400000" data-listing-file-modified-sort="1796187714854" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="353">
+<td class="listing-title"><a href="../clases/202611_actividad02_llm-contrato.pdf">Actividad 02: un LLM frente a un contrato</a></td>
+<td class="listing-pdf"><a href="202611_actividad02_llm-contrato.pdf" download="">Descargar PDF</a></td>
 </tr>
 </tbody>
 </table>
@@ -262,13 +310,21 @@ window.Quarto = {
 <div id="listing-material-anterior" class="quarto-listing quarto-listing-container-custom">
 <table class="table caption-top">
 <tbody>
-<tr class="odd" data-index="0" data-listing-date-sort="1782792000000" data-listing-file-modified-sort="1782280573236" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="26" data-listing-word-count-sort="5140">
+<tr class="odd" data-index="0" data-listing-date-sort="1796180400000" data-listing-file-modified-sort="1796187714880" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="26" data-listing-word-count-sort="5140">
 <td class="listing-title"><a href="../clases/diapo_01.html">Diapositiva 01</a></td>
 <td class="listing-pdf"><a href="diapo_01.pdf" download="">Descargar PDF</a></td>
 </tr>
-<tr class="even" data-index="1" data-listing-date-sort="1782792000000" data-listing-file-modified-sort="1782334317120" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1289">
+<tr class="even" data-index="1" data-listing-date-sort="1796180400000" data-listing-file-modified-sort="1796187714831" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2590">
+<td class="listing-title"><a href="../clases/202606_diapo01_introduccion-y-contexto.html">Diapositiva 01 (2026-06)</a></td>
+<td class="listing-pdf"><a href="202606_diapo01_introduccion-y-contexto.pdf" download="">Descargar PDF</a></td>
+</tr>
+<tr class="odd" data-index="2" data-listing-date-sort="1796180400000" data-listing-file-modified-sort="1796187714890" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1289">
 <td class="listing-title"><a href="../clases/diapo_02.html">Diapositiva 02</a></td>
 <td class="listing-pdf"><a href="diapo_02.pdf" download="">Descargar PDF</a></td>
+</tr>
+<tr class="even" data-index="3" data-listing-date-sort="1796180400000" data-listing-file-modified-sort="1796187714842" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1470">
+<td class="listing-title"><a href="../clases/202606_diapo02_calidad-gobernanza-sesgos-ia.html">Diapositiva 02 (2026-06)</a></td>
+<td class="listing-pdf"><a href="202606_diapo02_calidad-gobernanza-sesgos-ia.pdf" download="">Descargar PDF</a></td>
 </tr>
 </tbody>
 </table>

@@ -2,10 +2,14 @@
   {
     "listing": "/clases/index.html",
     "items": [
-      "/clases/202606_diapo01_introduccion-y-contexto.html",
-      "/clases/202606_diapo02_calidad-gobernanza-sesgos-ia.html",
+      "/clases/202611_diapo01_decision-a-caso-de-uso-ia.html",
+      "/clases/202611_diapo02_usar-y-gobernar-ia.html",
+      "/clases/202611_actividad01_auditoria-decision-stack.pdf",
+      "/clases/202611_actividad02_llm-contrato.pdf",
       "/clases/diapo_01.html",
-      "/clases/diapo_02.html"
+      "/clases/202606_diapo01_introduccion-y-contexto.html",
+      "/clases/diapo_02.html",
+      "/clases/202606_diapo02_calidad-gobernanza-sesgos-ia.html"
     ]
   }
 ]
