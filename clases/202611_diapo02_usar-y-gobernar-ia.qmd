@@ -41,7 +41,7 @@ library(knitr)
 Al terminar, podrán:
 
 1. Explicar qué componentes hay detrás de una solución de IA.
-2. Usar un LLM sobre un documento y **verificar** sus respuestas.
+2. Distinguir cuándo conviene un LLM, RAG o un agente, y cuándo **no**.
 3. Reconocer cómo fallan los modelos generativos y predictivos.
 4. Definir controles mínimos de **gobernanza y cumplimiento**.
 
@@ -52,11 +52,10 @@ Al terminar, podrán:
 ::: tiny
 | Bloque | Duración | Contenido |
 |---|---|---|
-| **1** | 25 min | El ecosistema de la IA |
-| **2** | 30 min | Práctica guiada (Actividad 02) |
-| **3** | 30 min | Dónde falla la IA |
-| **4** | 20 min | Gobernanza y regulación |
-| **Cierre** | 15 min | Checklist y reflexión |
+| **1** | 35 min | El ecosistema de la IA |
+| **2** | 40 min | Dónde falla la IA |
+| **3** | 25 min | Gobernanza y regulación |
+| **Cierre** | 20 min | Checklist y reflexión |
 
 : {tbl-colwidths="[20,20,60]"}
 :::
@@ -97,6 +96,18 @@ Los modelos **multimodales** pueden cubrir varias de estas funciones.
 - Puede escribir con la misma seguridad algo correcto y algo falso.
 
 **Consecuencia:** la calidad depende del **contexto** que se le entrega y de la **verificación** posterior.
+:::
+
+---
+
+## Anatomía de un buen prompt
+
+::: smaller
+1. **Rol y objetivo:** quién responde y para qué
+2. **Contexto:** el documento, delimitado claramente
+3. **Tarea:** qué extraer o comparar
+4. **Restricciones:** usar solo el documento; decir "no se indica"
+5. **Formato:** tabla, con la cita textual que respalda cada dato
 :::
 
 ---
@@ -163,53 +174,7 @@ Reduce los errores, pero **no los elimina**.
 
 **¿Qué proceso de su área podría beneficiarse de alguno de estos componentes, y cuál no debería automatizarse?**
 
-# Bloque 2: Práctica guiada
-
----
-
-## Actividad 02: un LLM frente a un contrato
-
-::: smaller
-Documento **ficticio** de un crédito de consumo. Usen el LLM que prefieran.
-
-| Ronda | Qué hacer | Min |
-|---|---|---|
-| **1** | Pedir un resumen con una instrucción simple | 5 |
-| **2** | Repetir con un prompt estructurado | 10 |
-| **3** | Verificar cada afirmación contra el documento | 10 |
-| **Debrief** | Compartir errores y aciertos | 5 |
-
-: {tbl-colwidths="[18,72,10]"}
-
-**Regla:** no peguen datos reales de clientes ni de su organización.
-:::
-
----
-
-## Anatomía de un buen prompt
-
-::: smaller
-1. **Rol y objetivo:** quién responde y para qué
-2. **Contexto:** el documento, delimitado claramente
-3. **Tarea:** qué extraer o comparar
-4. **Restricciones:** usar solo el documento; decir "no se indica"
-5. **Formato:** tabla, con la cita textual que respalda cada dato
-:::
-
----
-
-## Debrief
-
-::: smaller
-- ¿Qué cambió entre el prompt simple y el estructurado?
-- ¿Alguna respuesta **inventó** u **omitió** información?
-- ¿Las citas existían tal cual en el documento?
-- ¿El modelo obedeció algo que venía **dentro del documento**?
-- ¿Cuánto tiempo tomó verificar? ¿Sigue valiendo la pena?
-- ¿Qué decisión apoya el resumen y quién responde si está mal?
-:::
-
-# Bloque 3: Dónde falla la IA
+# Bloque 2: Dónde falla la IA
 
 ---
 
@@ -334,7 +299,7 @@ Un asistente responde consultas sobre comisiones. En pruebas contestó bien **95
 - ¿Quién responde si informa una comisión equivocada?
 :::
 
-# Bloque 4: Gobernanza y regulación
+# Bloque 3: Gobernanza y regulación
 
 ---
 
