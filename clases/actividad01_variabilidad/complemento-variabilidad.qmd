@@ -1,0 +1,56 @@
+---
+title: "¿Cuánto cambia la respuesta de la IA?"
+subtitle: "Complemento a la Actividad 01 — 100 auditorías del mismo proyecto"
+author: "Sebastián Egaña Santibáñez"
+lang: es
+format:
+  pdf:
+    toc: false
+    papersize: a4
+    geometry: margin=2.2cm
+    fontsize: 11pt
+    fig-pos: "H"
+---
+
+## Qué se hizo
+
+El prompt y el escenario de la Actividad 01 se enviaron **100 veces** a un mismo modelo (Claude Sonnet 5.5), el 7 de diciembre de 2026. Cada envío fue una conversación nueva, sin memoria de las anteriores y sin acceso a otros documentos. El texto no se cambió entre corridas.
+
+## 1. El semáforo casi no se mueve
+
+![Estado asignado a cada nivel del Decision Stack en las 100 corridas.](g1_semaforo.png){width=92%}
+
+96 de las 100 corridas entregaron exactamente el mismo semáforo. Ningún nivel recibió Verde.
+
+## 2. Los tres mayores riesgos son los mismos
+
+![Riesgos incluidos en el top 3 y el lugar que ocuparon.](g2_top3.png){width=92%}
+
+En 99 corridas el orden fue idéntico: *leakage*, luego métrica y validación, luego despliegue sin controles. En 99 los tres se clasificaron como bloqueantes.
+
+## 3. La variación está en los detalles
+
+![Número de corridas que mencionan cada idea en alguna parte de la respuesta.](g3_ideas.png){width=95%}
+
+El diagnóstico central se repite siempre. Cambia lo secundario: explicabilidad aparece en 58 corridas, reentrenamiento periódico en 55 y regulación o normativa solo en **5**. Quien consulta una sola vez tiene 1 posibilidad en 20 de que se le mencione la regulación.
+
+## 4. Ninguna respuesta es igual a otra
+
+![Largo de las respuestas y número de ideas (de las 19 medidas) por respuesta.](g4_forma.png){width=95%}
+
+La redacción y el largo cambian (entre 839 y 1.047 palabras). Ninguna corrida omitió más de 5 de las 19 ideas.
+
+## Para discutir
+
+1. Si las 100 respuestas coinciden, ¿significa que son **correctas**? ¿Qué tendrías que revisar para saberlo?
+2. ¿Qué viste tú en la Parte 1 que no aparece en ningún gráfico?
+3. La normativa casi no se mencionó. ¿Qué cambiarías en el prompt para que aparezca siempre?
+4. Algunas respuestas usan la fecha del día (59 mencionan 2026), que **no está en el escenario**. ¿Es un error o un aporte?
+5. ¿En qué tipo de tarea esta estabilidad sería suficiente y en cuál no?
+
+## Límites de este ejercicio
+
+- Se probó **un solo modelo** y un solo prompt. Otro modelo, u otra versión, puede variar mucho más o equivocarse de forma consistente.
+- El prompt es muy estructurado (pide niveles, tabla y 3 riesgos), lo que reduce la variación.
+- La fecha del día la entrega la herramienta usada para consultar el modelo, no el prompt.
+- Las 19 ideas las definimos después de leer respuestas; una segunda IA (Claude Haiku) marcó cuáles contiene cada una. Reentrenamiento se contó por búsqueda literal, porque el codificador lo sobrestimaba. Las cifras son aproximadas y no se revisaron a mano una por una.

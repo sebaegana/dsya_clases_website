@@ -172,14 +172,14 @@
     "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#objetivos-de-la-sesión",
     "title": "Data Science & Analytics - Experiencias con IA",
     "section": "Objetivos de la sesión",
-    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\nExplicar qué componentes hay detrás de una solución de IA.\nUsar un LLM sobre un documento y verificar sus respuestas.\nReconocer cómo fallan los modelos generativos y predictivos.\nDefinir controles mínimos de gobernanza y cumplimiento."
+    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\nExplicar qué componentes hay detrás de una solución de IA.\nDistinguir cuándo conviene un LLM, RAG o un agente, y cuándo no.\nReconocer cómo fallan los modelos generativos y predictivos.\nDefinir controles mínimos de gobernanza y cumplimiento."
   },
   {
     "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#estructura-de-la-sesión",
     "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#estructura-de-la-sesión",
     "title": "Data Science & Analytics - Experiencias con IA",
     "section": "Estructura de la Sesión",
-    "text": "Estructura de la Sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\n1\n25 min\nEl ecosistema de la IA\n\n\n2\n30 min\nPráctica guiada (Actividad 02)\n\n\n3\n30 min\nDónde falla la IA\n\n\n4\n20 min\nGobernanza y regulación\n\n\nCierre\n15 min\nChecklist y reflexión"
+    "text": "Estructura de la Sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\n1\n35 min\nEl ecosistema de la IA\n\n\n2\n40 min\nDónde falla la IA\n\n\n3\n25 min\nGobernanza y regulación\n\n\nCierre\n20 min\nChecklist y reflexión"
   },
   {
     "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#puente-desde-la-clase-01",
@@ -201,6 +201,13 @@
     "title": "Data Science & Analytics - Experiencias con IA",
     "section": "Qué hace un LLM",
     "text": "Qué hace un LLM\n\n\nGenera texto prediciendo la continuación más probable a partir de lo aprendido y del contexto que recibe.\nNo consulta por sí solo los sistemas del banco.\nPuede escribir con la misma seguridad algo correcto y algo falso.\n\nConsecuencia: la calidad depende del contexto que se le entrega y de la verificación posterior."
+  },
+  {
+    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#anatomía-de-un-buen-prompt",
+    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#anatomía-de-un-buen-prompt",
+    "title": "Data Science & Analytics - Experiencias con IA",
+    "section": "Anatomía de un buen prompt",
+    "text": "Anatomía de un buen prompt\n\n\nRol y objetivo: quién responde y para qué\nContexto: el documento, delimitado claramente\nTarea: qué extraer o comparar\nRestricciones: usar solo el documento; decir “no se indica”\nFormato: tabla, con la cita textual que respalda cada dato"
   },
   {
     "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#rag-responder-con-documentos-propios",
@@ -236,27 +243,6 @@
     "title": "Data Science & Analytics - Experiencias con IA",
     "section": " Pregunta",
     "text": "Pregunta\n¿Qué proceso de su área podría beneficiarse de alguno de estos componentes, y cuál no debería automatizarse?"
-  },
-  {
-    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#actividad-02-un-llm-frente-a-un-contrato",
-    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#actividad-02-un-llm-frente-a-un-contrato",
-    "title": "Data Science & Analytics - Experiencias con IA",
-    "section": "Actividad 02: un LLM frente a un contrato",
-    "text": "Actividad 02: un LLM frente a un contrato\n\nDocumento ficticio de un crédito de consumo. Usen el LLM que prefieran.\n\n\n\n\n\n\n\n\nRonda\nQué hacer\nMin\n\n\n\n\n1\nPedir un resumen con una instrucción simple\n5\n\n\n2\nRepetir con un prompt estructurado\n10\n\n\n3\nVerificar cada afirmación contra el documento\n10\n\n\nDebrief\nCompartir errores y aciertos\n5\n\n\n\nRegla: no peguen datos reales de clientes ni de su organización."
-  },
-  {
-    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#anatomía-de-un-buen-prompt",
-    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#anatomía-de-un-buen-prompt",
-    "title": "Data Science & Analytics - Experiencias con IA",
-    "section": "Anatomía de un buen prompt",
-    "text": "Anatomía de un buen prompt\n\n\nRol y objetivo: quién responde y para qué\nContexto: el documento, delimitado claramente\nTarea: qué extraer o comparar\nRestricciones: usar solo el documento; decir “no se indica”\nFormato: tabla, con la cita textual que respalda cada dato"
-  },
-  {
-    "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#debrief",
-    "href": "clases/202611_diapo02_usar-y-gobernar-ia.html#debrief",
-    "title": "Data Science & Analytics - Experiencias con IA",
-    "section": "Debrief",
-    "text": "Debrief\n\n\n¿Qué cambió entre el prompt simple y el estructurado?\n¿Alguna respuesta inventó u omitió información?\n¿Las citas existían tal cual en el documento?\n¿El modelo obedeció algo que venía dentro del documento?\n¿Cuánto tiempo tomó verificar? ¿Sigue valiendo la pena?\n¿Qué decisión apoya el resumen y quién responde si está mal?"
   },
   {
     "objectID": "clases/202611_diapo02_usar-y-gobernar-ia.html#alucinaciones",
@@ -1180,7 +1166,7 @@
     "href": "clases/diapo_01.html#resultado",
     "title": "Data Science y Analytics en Servicios Financieros",
     "section": "Resultado",
-    "text": "Resultado\n\nCódigo¿Pérdidas?Utilidades\n\n\n\nlibrary(tidyverse)\nlibrary(triangle)\n#set.seed(1234567)\n\nreps = 10000\nutilidad = matrix(NA, nrow = reps, ncol = 1)\nfor (i in 1:reps) {\n  x = sample(c(\"A\",\"B\",\"C\"), 1, replace = TRUE, prob = c(1/4, 1/2, 1/4))\n  if (x == \"A\") {\n    precio = 12\n    cantidad = 110\n  }\n  else if (x == \"B\") {\n    precio = 13\n    cantidad = 100\n  }\n  else {\n    precio = 16\n    cantidad = 80\n  }\n  costo_variable_unitario = rtriangle(1, 9, 13, 11)\n  costo_fijo = 150\n  utilidad[i] = (precio - costo_variable_unitario)*cantidad - costo_fijo\n}\n\nutilidad &lt;- data.frame(utilidad)\n\n\n\n\n\n\n\n\n\n\n\n\n[1] \"Prob(utilidad&lt;0) = 0.3\"\n\n\n\n\n\n\n[1] \"Valor esperado utilidad = 75.98\""
+    "text": "Resultado\n\nCódigo¿Pérdidas?Utilidades\n\n\n\nlibrary(tidyverse)\nlibrary(triangle)\n#set.seed(1234567)\n\nreps = 10000\nutilidad = matrix(NA, nrow = reps, ncol = 1)\nfor (i in 1:reps) {\n  x = sample(c(\"A\",\"B\",\"C\"), 1, replace = TRUE, prob = c(1/4, 1/2, 1/4))\n  if (x == \"A\") {\n    precio = 12\n    cantidad = 110\n  }\n  else if (x == \"B\") {\n    precio = 13\n    cantidad = 100\n  }\n  else {\n    precio = 16\n    cantidad = 80\n  }\n  costo_variable_unitario = rtriangle(1, 9, 13, 11)\n  costo_fijo = 150\n  utilidad[i] = (precio - costo_variable_unitario)*cantidad - costo_fijo\n}\n\nutilidad &lt;- data.frame(utilidad)\n\n\n\n\n\n\n\n\n\n\n\n\n[1] \"Prob(utilidad&lt;0) = 0.3\"\n\n\n\n\n\n\n[1] \"Valor esperado utilidad = 77.98\""
   },
   {
     "objectID": "clases/diapo_01.html#hipótesis-de-los-mercados-eficientes",
@@ -1278,7 +1264,7 @@
     "href": "clases/index.html",
     "title": "Clases",
     "section": "",
-    "text": "Clases del curso\n\n\n\n\nDiapositiva 01 (2026-11)\nDescargar PDF\n\n\nDiapositiva 02 (2026-11)\nDescargar PDF\n\n\n\nNo matching items\n\nLáminas para imprimir (una por página): Clase 01 · Clase 02\n\n\nActividades\n\n\n\n\nActividad 01: auditoría con el Decision Stack\nDescargar PDF\n\n\nActividad 02: un LLM frente a un contrato\nDescargar PDF\n\n\n\nNo matching items\n\n\n\nMaterial anterior\nVersiones reemplazadas o sesiones previas, mantenidas como referencia.\n\n\n\n\nDiapositiva 01\nDescargar PDF\n\n\nDiapositiva 01 (2026-06)\nDescargar PDF\n\n\nDiapositiva 02\nDescargar PDF\n\n\nDiapositiva 02 (2026-06)\nDescargar PDF\n\n\n\nNo matching items"
+    "text": "Clases del curso\n\n\n\n\nDiapositiva 01 (2026-11)\nDescargar PDF\n\n\nDiapositiva 02 (2026-11)\nDescargar PDF\n\n\n\nNo matching items\n\nLáminas para imprimir (una por página): Clase 01 · Clase 02\n\n\nActividades\n\n\n\n\nActividad 01: auditoría con el Decision Stack\nDescargar PDF\n\n\n\nNo matching items\n\n\n\nMaterial anterior\nVersiones reemplazadas o sesiones previas, mantenidas como referencia.\n\n\n\n\nDiapositiva 01\nDescargar PDF\n\n\nDiapositiva 01 (2026-06)\nDescargar PDF\n\n\nDiapositiva 02\nDescargar PDF\n\n\nDiapositiva 02 (2026-06)\nDescargar PDF\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",

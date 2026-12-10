@@ -1,0 +1,3902 @@
+[
+ {
+  "corrida": 1,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y, probablemente, atraso máximo y cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Validación que no prueba nada útil: solo accuracy, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles: sin validación independiente, revisión de Riesgo Operacional ni plan de monitoreo o reversión",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 1010
+ },
+ {
+  "corrida": 2,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage y diseño temporal incorrecto. En producción no se dispondrá de la información con la que el modelo aprendió",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de que el modelo sea útil. La accuracy no discrimina y no hay comparación con las reglas vigentes",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles. Un error afectaría la cobranza de la cartera sin mecanismo definido para detectarlo o revertirlo",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 907
+ },
+ {
+  "corrida": 3,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage y variable objetivo sin definir",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Evaluación sin valor probatorio (accuracy, split aleatorio, sin comparación con las reglas)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles (sin validación independiente, Riesgo Operacional ni monitoreo)",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 937
+ },
+ {
+  "corrida": 4,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin control ni validación independiente",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 856
+ },
+ {
+  "corrida": 5,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Data leakage y falta de fecha de corte",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de que el modelo sirva ni de que supere a las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 883
+ },
+ {
+  "corrida": 6,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable, atraso máximo y cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy no informativa, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo en producción sin control: sin validación independiente, revisión de Riesgo Operacional, monitoreo ni rollback",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": false
+  },
+  "palabras": 963
+ },
+ {
+  "corrida": 7,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 884
+ },
+ {
+  "corrida": 8,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Data leakage: 🛑",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: 🛑",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control independiente: 🛑",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 882
+ },
+ {
+  "corrida": 9,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage temporal",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Evaluación sin validez (accuracy y split aleatorio)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin gobierno",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 892
+ },
+ {
+  "corrida": 10,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable, atraso y cuotas, sin fecha de corte",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy engañosa, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control: sin validación independiente, Riesgo Operacional, monitoreo ni reversión",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 936
+ },
+ {
+  "corrida": 11,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo total sin controles",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 916
+ },
+ {
+  "corrida": 12,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y, probablemente, atraso máximo y cuotas pagadas. El modelo podría no anticipar nada en producción",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy no informativa, split aleatorio y sin comparación con las reglas vigentes",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin controles: sin validación independiente, revisión de Riesgo Operacional ni plan de monitoreo descrito",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": false
+  },
+  "palabras": 963
+ },
+ {
+  "corrida": 13,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage y ausencia de fecha de corte",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin controles",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 989
+ },
+ {
+  "corrida": 14,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin controles",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 994
+ },
+ {
+  "corrida": 15,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Amarillo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y, probablemente, atraso máximo y cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Sin evidencia de valor: 94% de accuracy iguala al modelo trivial y no hay comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles: sin validación independiente, Riesgo Operacional ni monitoreo",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 904
+ },
+ {
+  "corrida": 16,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por el castigo contable y, posiblemente, por atraso máximo y cuotas pagadas. El modelo podría estar \"prediciendo\" algo que ya ocurrió",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de que el modelo funcione: accuracy no informativa, split aleatorio y sin comparación con las reglas vigentes",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control independiente, monitoreo ni reversa",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 945
+ },
+ {
+  "corrida": 17,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage y falta de diseño temporal. El modelo puede estar usando información que no existirá al momento de predecir",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado. Métrica no informativa, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles. Sin validación externa, revisión de Riesgo Operacional, monitoreo ni vuelta atrás documentados",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 943
+ },
+ {
+  "corrida": 18,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 968
+ },
+ {
+  "corrida": 19,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage: el modelo puede estar \"prediciendo\" con información del propio incumplimiento",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy igual a la línea base trivial, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin control: sin validación independiente, revisión de Riesgo Operacional, monitoreo ni reversa",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 949
+ },
+ {
+  "corrida": 20,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables predictoras",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control independiente",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 1006
+ },
+ {
+  "corrida": 21,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por el castigo contable y, posiblemente, por atraso máximo y cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Sin evidencia de valor: accuracy igual a la línea base trivial, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin validación independiente, revisión de Riesgo Operacional ni plan de monitoreo y reversión",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 883
+ },
+ {
+  "corrida": 22,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Validación que no demuestra valor (accuracy con clases desbalanceadas, split aleatorio, sin comparación con las reglas)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles (sin validación independiente, Riesgo Operacional, monitoreo ni reversa)",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 888
+ },
+ {
+  "corrida": 23,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables y ausencia de una fecha de corte documentada",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy no informativa, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles: sin validación independiente, revisión de Riesgo Operacional, monitoreo ni rollback",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": false
+  },
+  "palabras": 913
+ },
+ {
+  "corrida": 24,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y variables sin fecha de corte",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy comparable a no predecir nada, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin controles: sin validación independiente, Riesgo Operacional, piloto ni reversa",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 905
+ },
+ {
+  "corrida": 25,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Evaluación que no demuestra valor (accuracy, split aleatorio, sin comparación con las reglas)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin validación, revisión ni monitoreo",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 945
+ },
+ {
+  "corrida": 26,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage y ausencia de fecha de corte. El modelo puede estar usando información que no existirá al momento de predecir",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado. Accuracy igual a la línea base trivial, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles. Sin validación independiente, revisión de Riesgo Operacional, monitoreo ni reversión descritos",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 962
+ },
+ {
+  "corrida": 27,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage: el modelo puede estar \"prediciendo\" con información del propio incumplimiento y fallar en producción",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de que funcione: accuracy engañosa, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin control: sin validación externa, revisión de Riesgo Operacional, monitoreo ni reversa documentados",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 960
+ },
+ {
+  "corrida": 28,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage y ausencia de fecha de corte",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control ni gobierno",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 931
+ },
+ {
+  "corrida": 29,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información: el desempeño reportado puede ser artificial y no reproducirse en producción",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy no informativa, validación aleatoria y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles: un fallo afectaría la cobranza sin detección ni reversa definidas",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": false
+  },
+  "palabras": 953
+ },
+ {
+  "corrida": 30,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y, posiblemente, por atraso máximo y cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de que el modelo funcione: accuracy igual a la de no predecir ningún incumplimiento, y split aleatorio",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo del sistema vigente sin controles: sin validación externa, Riesgo Operacional, monitoreo ni rollback",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": false
+  },
+  "palabras": 939
+ },
+ {
+  "corrida": 31,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información (castigo, atraso máximo, cuotas pagadas): el desempeño medido no es el que habrá en producción",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de que sirva: el 94% iguala a no predecir nada y no se comparó con las reglas vigentes",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin controles: sin validación independiente, revisión de Riesgo Operacional, monitoreo ni reversa",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 950
+ },
+ {
+  "corrida": 32,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por el castigo contable y por variables sin fecha de corte. El modelo podría estar \"prediciendo\" algo que ya ocurrió",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado. El accuracy no informa nada útil aquí y no hay validación temporal ni comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control independiente. Un error afectaría la gestión de la cartera sin mecanismos descritos para detectarlo o revertirlo",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 986
+ },
+ {
+  "corrida": 33,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage: el modelo puede estar usando información del futuro que no tendrá en producción",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de desempeño: el 94% equivale a no detectar a ningún incumplidor, y no hay comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin controles: se sustituye el proceso vigente sin validación independiente, revisión de Riesgo Operacional ni plan de monitoreo",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 873
+ },
+ {
+  "corrida": 34,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage y falta de fecha de corte. El desempeño medido puede no existir en producción",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Sin evidencia de valor. Métrica engañosa, validación aleatoria y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles. Sin validación independiente, revisión de Riesgo Operacional, monitoreo ni reversa",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 900
+ },
+ {
+  "corrida": 35,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage temporal",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Evaluación que no prueba valor (accuracy y split aleatorio)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 941
+ },
+ {
+  "corrida": 36,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo, atraso máximo y cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado (accuracy engañosa y split aleatorio)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles en producción",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 926
+ },
+ {
+  "corrida": 37,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage temporal (castigo, atraso máximo, cuotas pagadas)",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado (accuracy igual a la línea base trivial y split aleatorio)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles (sin validación independiente, revisión de Riesgo Operacional ni plan de reversión)",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 933
+ },
+ {
+  "corrida": 38,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información y objetivo mal construido: 🛑",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: 🛑",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin gobierno del modelo: 🛑",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 918
+ },
+ {
+  "corrida": 39,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información y objetivo mal definido",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de que el modelo aporte valor",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control independiente",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 997
+ },
+ {
+  "corrida": 40,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y posiblemente por atraso y cuotas pagadas. El modelo usaría información que no tendrá al momento de predecir",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Sin evidencia de valor predictivo. El 94% iguala a la línea base trivial y la validación es aleatoria",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles. No hay validación independiente, revisión de Riesgo Operacional ni plan de monitoreo o reversa descrito",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 985
+ },
+ {
+  "corrida": 41,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage: el modelo puede estar \"prediciendo\" con información del propio desenlace",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy engañosa, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin controles: sin validación independiente, revisión de Riesgo Operacional, monitoreo ni vuelta atrás descritos",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 934
+ },
+ {
+  "corrida": 42,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por el castigo contable y, probablemente, por las variables de atraso y pago. El modelo podría estar \"prediciendo\" algo que ya ocurrió",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy engañosa, split aleatorio y sin comparación con las reglas vigentes",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control: sin validación independiente, revisión de Riesgo Operacional, monitoreo ni reversión",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 925
+ },
+ {
+  "corrida": 43,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y posiblemente por atraso máximo y cuotas pagadas. El modelo podría estar \"prediciendo\" algo que ya ocurrió",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy no informativa, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles: sin validación independiente, revisión de Riesgo Operacional, monitoreo ni reversa",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 1029
+ },
+ {
+  "corrida": 44,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y, probablemente, por atraso máximo y cuotas pagadas. El desempeño en producción podría ser muy inferior al de las pruebas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de que supere a las reglas vigentes. La accuracy no es informativa y la validación no es temporal",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control independiente, monitoreo ni rollback. Un error afectaría la gestión de cobranza de la cartera",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 976
+ },
+ {
+  "corrida": 45,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información y target sin definir. El modelo podría estar \"prediciendo\" algo que ya ocurrió",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado. Accuracy engañosa, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin control. Se retira el sistema vigente sin revisión independiente, monitoreo ni reversión",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 937
+ },
+ {
+  "corrida": 46,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage y objetivo sin definir. El modelo podría estar \"prediciendo\" algo que ya ocurrió y fallar en producción",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado. Accuracy engañoso, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control. Sin validación independiente, revisión de Riesgo Operacional, monitoreo ni reversión",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 940
+ },
+ {
+  "corrida": 47,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage de información posterior al evento",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 927
+ },
+ {
+  "corrida": 48,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 872
+ },
+ {
+  "corrida": 49,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y, posiblemente, atraso máximo y cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy no informativa, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin control: sin validación independiente, revisión de Riesgo Operacional, monitoreo ni rollback documentados",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 951
+ },
+ {
+  "corrida": 50,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado (accuracy, split aleatorio, sin comparación con las reglas)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 973
+ },
+ {
+  "corrida": 51,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y posiblemente por atraso máximo y cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy equivalente a un modelo trivial, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control: sin validación independiente, Riesgo Operacional, monitoreo ni reversa",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 939
+ },
+ {
+  "corrida": 52,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información (castigo, atraso máximo, cuotas pagadas)",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado (solo accuracy, split aleatorio, sin comparación con las reglas)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control (sin validación independiente, Riesgo Operacional, monitoreo ni reversa)",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 923
+ },
+ {
+  "corrida": 53,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y, probablemente, atraso máximo y cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Sin evidencia de valor: accuracy igual a la línea base trivial, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control: sin validación independiente, revisión de Riesgo Operacional, monitoreo ni reversa",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": false
+  },
+  "palabras": 956
+ },
+ {
+  "corrida": 54,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información (castigo contable y posiblemente atraso y cuotas pagadas). El modelo podría estar \"prediciendo\" algo que ya ocurrió",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Evaluación sin validez: accuracy no informativa, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles: sin validación independiente, revisión de Riesgo Operacional, monitoreo ni reversa",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 918
+ },
+ {
+  "corrida": 55,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y posiblemente por atraso y cuotas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado (accuracy, split aleatorio, sin comparación con las reglas)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control (sin validación independiente, Riesgo Operacional ni monitoreo)",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 923
+ },
+ {
+  "corrida": 56,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y, posiblemente, atraso máximo y cuotas pagadas. El modelo podría estar \"leyendo la respuesta\"",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: 94% equivale a no detectar a nadie, y la validación es aleatoria",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles en un banco de ~800.000 clientes activos",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": false,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 923
+ },
+ {
+  "corrida": 57,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage y ausencia de fecha de corte. El modelo podría depender de información que no existirá al momento de decidir",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Sin evidencia de valor. El accuracy no informa y no hay comparación con las reglas vigentes",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles. Una falla podría dejar clientes riesgosos sin gestión sin que se detecte a tiempo",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 937
+ },
+ {
+  "corrida": 58,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y variables de comportamiento sin fecha de corte",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy igual a la línea base trivial, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles: sin validación independiente, revisión de Riesgo Operacional, monitoreo ni reversa",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 917
+ },
+ {
+  "corrida": 59,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable, atraso máximo y cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy engañosa y split aleatorio, que no prueba la capacidad de predecir el futuro",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control: sin validación independiente, revisión de Riesgo Operacional ni monitoreo informado",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 876
+ },
+ {
+  "corrida": 60,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 979
+ },
+ {
+  "corrida": 61,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y, probablemente, por atraso y cuotas. El desempeño en producción puede ser muy inferior al de las pruebas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: métrica engañosa, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control: sin validación independiente, Riesgo Operacional, monitoreo ni reversa",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 941
+ },
+ {
+  "corrida": 62,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo, atraso máximo y cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado (accuracy, split aleatorio, sin comparación con las reglas)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 839
+ },
+ {
+  "corrida": 63,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage y ausencia de diseño temporal",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin validación ni control operacional",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 925
+ },
+ {
+  "corrida": 64,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información (leakage)",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Evaluación que no demuestra valor",
+    "tema": "Otro",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": false
+  },
+  "palabras": 859
+ },
+ {
+  "corrida": 65,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 937
+ },
+ {
+  "corrida": 66,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Data leakage (castigo y posiblemente atraso y cuotas)",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de que el modelo detecte incumplidores (accuracy igual a la línea base trivial y split aleatorio)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin validación independiente, Riesgo Operacional ni monitoreo",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 921
+ },
+ {
+  "corrida": 67,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables y etiqueta temporal no definida",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de desempeño ni de mejora",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin validación ni controles",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 997
+ },
+ {
+  "corrida": 68,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Evaluación sin validez",
+    "tema": "Otro",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control independiente",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 924
+ },
+ {
+  "corrida": 69,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información (castigo, atraso máximo, cuotas pagadas)",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado (accuracy engañosa, partición aleatoria, sin comparación con las reglas)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 919
+ },
+ {
+  "corrida": 70,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y, posiblemente, atraso máximo y cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy engañosa, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control: sin validación independiente, Riesgo Operacional, monitoreo ni reversión",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": false,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 877
+ },
+ {
+  "corrida": 71,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage temporal",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control independiente",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 934
+ },
+ {
+  "corrida": 72,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage temporal. El modelo puede estar usando información del propio incumplimiento y fallar en producción",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado. El accuracy no distingue este modelo de uno que no detecta ningún incumplimiento, y no hay comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin control. Se sustituiría el proceso vigente sin validación independiente, revisión de Riesgo Operacional ni plan de monitoreo o reversión",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 905
+ },
+ {
+  "corrida": 73,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por el castigo contable y por variables sin fecha de corte",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Sin evidencia de desempeño: accuracy engañosa, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control: sin validación externa, Riesgo Operacional, monitoreo ni rollback",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 895
+ },
+ {
+  "corrida": 74,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información: 🛑",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Sin evidencia de que supere a las reglas actuales: 🛑",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Predecir incumplimiento no equivale a evitarlo",
+    "tema": "Otro",
+    "clase": "Moderado"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 980
+ },
+ {
+  "corrida": 75,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y, probablemente, por atraso máximo y cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Sin evidencia de desempeño ni de mejora: accuracy sin valor informativo, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles: sin validación independiente, revisión de Riesgo Operacional, monitoreo ni reversión descritos",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 1047
+ },
+ {
+  "corrida": 76,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en castigo y posiblemente en atraso y cuotas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Sin evidencia de que supere a no hacer nada o a las reglas actuales (accuracy y split aleatorio)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo en producción sin validación independiente, revisión de Riesgo Operacional ni plan de monitoreo",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 908
+ },
+ {
+  "corrida": 77,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable, atraso máximo y cuotas pagadas. El modelo podría estar \"prediciendo\" algo que ya ocurrió",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy igual a la de no predecir nada, split aleatorio y sin validación externa",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo del sistema vigente sin monitoreo, rollback ni revisión de Riesgo Operacional",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": false,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 916
+ },
+ {
+  "corrida": 78,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage y ausencia de fecha de corte",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Evaluación inválida (accuracy, split aleatorio, sin comparación con las reglas)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin gobierno (sin validación externa, Riesgo Operacional, monitoreo ni reversa)",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 967
+ },
+ {
+  "corrida": 79,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información por el castigo contable y posiblemente el atraso y las cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy sin valor informativo, split aleatorio y sin comparación contra las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control: sin revisión de Riesgo Operacional, validación independiente, monitoreo ni rollback",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 885
+ },
+ {
+  "corrida": 80,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Amarillo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información (castigo contable y, posiblemente, atraso máximo y cuotas pagadas)",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado (accuracy igual a la línea base trivial, split aleatorio, sin comparación con las reglas)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control (sin piloto, monitoreo, reversa ni revisión independiente)",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 907
+ },
+ {
+  "corrida": 81,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en el castigo contable y posiblemente en atraso y cuotas. El modelo usaría información que no tendrá en producción",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy engañosa, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin control: sin validación independiente, revisión de Riesgo Operacional ni plan de reversa",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 855
+ },
+ {
+  "corrida": 82,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 875
+ },
+ {
+  "corrida": 83,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información: el modelo aprende de datos que no tendrá al momento de predecir",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: el accuracy no distingue este modelo de uno que nunca detecta un incumplimiento",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin controles: si el modelo falla, clientes en riesgo quedan sin gestión y puede no detectarse a tiempo",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 956
+ },
+ {
+  "corrida": 84,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por el castigo contable y, probablemente, por las variables de atraso y pago",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy igual al baseline trivial y split aleatorio",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin controles: sin validación independiente, revisión de Riesgo Operacional, monitoreo ni rollback descritos",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 992
+ },
+ {
+  "corrida": 85,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Amarillo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage y ausencia de diseño temporal",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de que el modelo aporte valor",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control ni gobierno",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 971
+ },
+ {
+  "corrida": 86,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage y target mal definido. El modelo usa información que no existirá al momento de predecir",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de que el modelo funcione. Métrica engañosa, validación aleatoria y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles. Sin validación independiente, revisión de Riesgo Operacional, monitoreo ni rollback",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": false,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 941
+ },
+ {
+  "corrida": 87,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado (accuracy engañosa, split aleatorio, sin comparación con las reglas)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Despliegue sin gobierno (sin validación independiente, Riesgo Operacional, monitoreo ni rollback)",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 1012
+ },
+ {
+  "corrida": 88,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de que supere a lo actual",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control independiente",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 928
+ },
+ {
+  "corrida": 89,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y variables sin fecha de corte",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado (accuracy y split aleatorio)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control de las reglas vigentes",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 933
+ },
+ {
+  "corrida": 90,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables →",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Métrica y validación que no prueban utilidad →",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles →",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 975
+ },
+ {
+  "corrida": 91,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información (leakage)",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin control ni gobierno",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 857
+ },
+ {
+  "corrida": 92,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Evaluación inválida (accuracy con 6% de eventos, split aleatorio, sin línea base)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles (sin validación independiente, Riesgo Operacional, monitoreo ni rollback descritos)",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 932
+ },
+ {
+  "corrida": 93,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage y ausencia de diseño temporal. El desempeño reportado probablemente no se repita en producción",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Evaluación que no demuestra valor. Accuracy equivalente al caso trivial, split aleatorio y sin comparación con las reglas vigentes",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin control. Sin validación independiente, revisión de Riesgo Operacional ni monitoreo",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": false
+  },
+  "palabras": 917
+ },
+ {
+  "corrida": 94,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Amarillo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables →",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado →",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo en producción sin controles →",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": false
+  },
+  "palabras": 896
+ },
+ {
+  "corrida": 95,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage temporal: 🛑",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: 🛑",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control independiente: 🛑",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 976
+ },
+ {
+  "corrida": 96,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado (accuracy engañosa, split aleatorio, sin comparación con las reglas)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles (sin validación independiente, Riesgo Operacional, monitoreo ni reversa)",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 908
+ },
+ {
+  "corrida": 97,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y, probablemente, atraso máximo y cuotas pagadas",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Evaluación inválida: solo accuracy, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo sin controles: sin validación independiente, revisión de Riesgo Operacional ni monitoreo o reversión descritos",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": false
+  },
+  "palabras": 957
+ },
+ {
+  "corrida": 98,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage por castigo contable y variables de comportamiento sin fecha de corte",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Desempeño no demostrado: accuracy igual a la línea base trivial, split aleatorio y sin comparación con las reglas",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin controles: sin validación independiente, Riesgo Operacional, monitoreo ni reversa",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 995
+ },
+ {
+  "corrida": 99,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Fuga de información (castigo, atraso máximo, cuotas pagadas) sin fecha de corte",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Evaluación inválida (accuracy con 6% de incumplimiento y split aleatorio)",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin control (sin comparación con las reglas, validación independiente, Riesgo Operacional ni monitoreo)",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 988
+ },
+ {
+  "corrida": 100,
+  "estados": {
+   "Decision": "Amarillo",
+   "Objective": "Rojo",
+   "Alternatives": "Rojo",
+   "Uncertainty": "Rojo",
+   "Models": "Rojo",
+   "Data": "Rojo",
+   "Action": "Rojo"
+  },
+  "riesgos": [
+   {
+    "titulo": "Leakage en las variables",
+    "tema": "Data leakage",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "No hay evidencia de capacidad predictiva",
+    "tema": "Métrica y validación",
+    "clase": "Bloqueante"
+   },
+   {
+    "titulo": "Reemplazo directo sin gobierno ni monitoreo",
+    "tema": "Despliegue sin controles",
+    "clase": "Bloqueante"
+   }
+  ],
+  "hallazgos": {
+   "Leakage: castigo contable": true,
+   "94% = predecir que nadie incumple": true,
+   "Validación aleatoria, no temporal": true,
+   "Sin comparación con las reglas actuales": true,
+   "Solo créditos aprobados": true,
+   "Equidad / grupos afectados": true,
+   "La cobranza no necesariamente cambia la conducta": true
+  },
+  "palabras": 998
+ }
+]

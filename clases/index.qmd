@@ -11,7 +11,6 @@ listing:
   - id: actividades
     contents:
       - "202611_actividad01_auditoria-decision-stack.qmd"
-      - "202611_actividad02_llm-contrato.qmd"
     template: "_listado-clases.ejs.md"
     sort: "listing_title"
     fields: [listing_title, pdf]
