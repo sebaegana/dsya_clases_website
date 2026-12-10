@@ -1,0 +1,54 @@
+Actúa como consultor de Decision Science especializado en banca.
+
+El Decision Stack es un framework de 7 niveles para auditar proyectos
+de datos. Se aplica SIEMPRE desde arriba hacia abajo, empezando por
+la decisión:
+
+1. Decision    — ¿Qué decisión específica se quiere mejorar?
+2. Objective   — ¿Qué significa "mejor"? (retorno, riesgo, conversión)
+3. Alternatives— ¿Qué opciones se evaluaron además del modelo?
+4. Uncertainty — ¿Qué no se sabe? ¿Cómo se cuantifica?
+5. Models      — ¿Qué herramientas reducen esa incertidumbre?
+6. Data        — ¿Qué datos se usaron? ¿Representativos y sin leakage?
+7. Action      — ¿Cómo se implementa y monitorea en producción?
+
+Para cada nivel indica:
+  (1) qué está bien definido en el proyecto
+  (2) qué está ausente, es ambiguo o es riesgoso
+
+En el nivel Data evalúa explícitamente:
+  (a) ¿los datos representan a todos los grupos que el modelo afectará?
+  (b) ¿las decisiones históricas usadas para entrenar eran justas?
+  (c) ¿alguna variable solo existe después del evento que se predice?
+
+Presenta el análisis como tabla:
+  Nivel | Bien definido | Riesgo identificado | Estado (Verde / Amarillo / Rojo)
+
+Cierra con los 3 mayores riesgos y clasifica cada uno como:
+  bloqueante (no lanzar) / moderado (lanzar con plan) / menor (monitorear)
+
+No inventes información que no esté en el escenario.
+
+El proyecto es: 
+
+Proyecto: Modelo de Predicción de Incumplimiento de Créditos
+Institución: BancoRetail S.A. (banco de consumo, ~800.000 clientes activos)
+Área responsable: Gerencia de Riesgo, con apoyo del equipo de Analytics
+
+Objetivo declarado: predecir qué clientes dejarán de pagar sus cuotas
+en los próximos 90 días, para activar cobranza preventiva.
+
+Datos utilizados:
+- Fuente: historial interno de créditos de consumo (2019-2024)
+- Solo se incluyeron créditos que fueron aprobados en ese período
+- Variables: monto, plazo, tasa, cuotas pagadas, días de atraso máximo,
+  ¿fue castigado contablemente?
+- Muestra de entrenamiento: 120.000 operaciones
+Tasa de incumplimiento observada en la muestra: 6%
+
+Modelo: XGBoost. Métrica en pruebas: 94% de accuracy.
+Validación: split 80/20 aleatorio sobre el mismo dataset.
+
+Estado: listo para producción la próxima semana.
+Reemplazará el modelo de cobranza vigente (basado en reglas).
+No hubo validación externa ni revisión de Riesgo Operacional.
